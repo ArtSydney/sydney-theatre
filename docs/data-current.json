@@ -2240,6 +2240,22 @@
     "snippet": "Red Light Confidential - Winners of 'Best Burlesque Event' in 2025!"
   },
   {
+    "id": "5581988a54b8",
+    "title": "Write Together, Rise Together",
+    "venue": "Riverside Theatres",
+    "venue_id": "riverside-theatres",
+    "suburb": "Parramatta",
+    "genre": "play",
+    "status": "active",
+    "start_date": "2026-12-03",
+    "end_date": "2026-12-05",
+    "booking_url": "https://riversideparramatta.com.au/whats-on/write-together-rise-together/",
+    "price_from": null,
+    "free_event": false,
+    "source": "venue-feed",
+    "snippet": ""
+  },
+  {
     "id": "25bcb8c7dffc",
     "title": "The Next Chapter",
     "venue": "Riverside Theatres",
@@ -2416,70 +2432,6 @@
     "snippet": ""
   },
   {
-    "id": "84d256a44a8c",
-    "title": "A Velvet Rendezvous",
-    "venue": "Coogee Diggers",
-    "venue_id": "",
-    "suburb": "Coogee",
-    "genre": "cabaret",
-    "status": "active",
-    "start_date": "2026-11-28",
-    "end_date": "2026-11-28",
-    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/a-velvet-rendezvous",
-    "price_from": null,
-    "free_event": false,
-    "source": "cityofsydney",
-    "snippet": "A Burlesque & Variety Evening of Decadence & Divine Tease"
-  },
-  {
-    "id": "b5148435c314",
-    "title": "The Western Line",
-    "venue": "Riverside Theatres",
-    "venue_id": "riverside-theatres",
-    "suburb": "Parramatta",
-    "genre": "play",
-    "status": "active",
-    "start_date": "2026-11-28",
-    "end_date": "2026-11-28",
-    "booking_url": "https://riversideparramatta.com.au/whats-on/the-western-line/",
-    "price_from": 38.75,
-    "free_event": false,
-    "source": "venue-feed",
-    "snippet": ""
-  },
-  {
-    "id": "5581988a54b8",
-    "title": "Write Together, Rise Together",
-    "venue": "Riverside Theatres",
-    "venue_id": "riverside-theatres",
-    "suburb": "Parramatta",
-    "genre": "play",
-    "status": "active",
-    "start_date": "2026-11-28",
-    "end_date": "2026-12-05",
-    "booking_url": "https://riversideparramatta.com.au/whats-on/write-together-rise-together/",
-    "price_from": null,
-    "free_event": false,
-    "source": "venue-feed",
-    "snippet": ""
-  },
-  {
-    "id": "aa1ecb24f6be",
-    "title": "SZN7",
-    "venue": "Riverside Theatres",
-    "venue_id": "riverside-theatres",
-    "suburb": "Parramatta",
-    "genre": "play",
-    "status": "active",
-    "start_date": "2026-11-28",
-    "end_date": "2026-11-28",
-    "booking_url": "https://riversideparramatta.com.au/whats-on/szn7/",
-    "price_from": null,
-    "free_event": false,
-    "source": "venue-feed",
-    "snippet": ""
-  },
-  {
     "id": "9d54ffc50917",
     "title": "Teatro Flamenco with Diana Reyes Flamenco Dance Co",
     "venue": "",
@@ -2494,22 +2446,6 @@
     "free_event": false,
     "source": "cityofsydney",
     "snippet": "Flamenco dance and music performance with live music"
-  },
-  {
-    "id": "fce30cbc6d58",
-    "title": "Ukrainian Theatre: Irma Vytovska in Kyivska Perepichka",
-    "venue": "",
-    "venue_id": "",
-    "suburb": "Balmain",
-    "genre": "play",
-    "status": "active",
-    "start_date": "2026-11-28",
-    "end_date": "2026-11-28",
-    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/ukrainian-theatre-irma-vytovska-in-kyivska-perepichka",
-    "price_from": null,
-    "free_event": false,
-    "source": "cityofsydney",
-    "snippet": "Discover contemporary Ukrainian theatre through ‘Kyivska Perepichka’ – raw, moving, bold and unforgettable"
   },
   {
     "id": "e532e27a9e3c",
@@ -2544,22 +2480,6 @@
     "snippet": "Seduction, ambition and divine consequence"
   },
   {
-    "id": "c6114915f808",
-    "title": "Molière malgré Elles | Molière, Her way",
-    "venue": "PACT",
-    "venue_id": "pact-centre",
-    "suburb": "Erskineville",
-    "genre": "play",
-    "status": "active",
-    "start_date": "2026-11-24",
-    "end_date": "2026-11-28",
-    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/moliere-malgre-elles-or-moliere-her-way",
-    "price_from": null,
-    "free_event": false,
-    "source": "cityofsydney",
-    "snippet": "A play in French with English surtitles that cast a modern light on the father of French comedy"
-  },
-  {
     "id": "4fff4ab0dffa",
     "title": "The Coconut Children (Đứa Trẻ Trái Dừa)",
     "venue": "Upstairs Theatre | Belvoir St Theatre",
@@ -2590,22 +2510,6 @@
     "free_event": false,
     "source": "todaytix",
     "snippet": "Shakespeare’s most haunting thriller follows the story of Macbeth, a Scottish general, famed for his exploits."
-  },
-  {
-    "id": "e0660c1dbdce",
-    "title": "The Memory of Water",
-    "venue": "Flight Path Theatre",
-    "venue_id": "flight-path-theatre",
-    "suburb": "Marrickville",
-    "genre": "play",
-    "status": "active",
-    "start_date": "2026-11-18",
-    "end_date": "2026-11-28",
-    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/the-memory-of-water",
-    "price_from": null,
-    "free_event": false,
-    "source": "cityofsydney",
-    "snippet": "Three sisters. One funeral. Grief, laughter, and the strange tides of memory."
   },
   {
     "id": "16a0e9e038d4",
@@ -2672,22 +2576,6 @@
     "snippet": "The inspiring, energy-filled musical memoir"
   },
   {
-    "id": "6bcff08c68ab",
-    "title": "Medley",
-    "venue": "KXT on Broadway",
-    "venue_id": "kxt",
-    "suburb": "Ultimo",
-    "genre": "comedy",
-    "status": "active",
-    "start_date": "2026-11-14",
-    "end_date": "2026-11-28",
-    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/medley",
-    "price_from": null,
-    "free_event": false,
-    "source": "cityofsydney",
-    "snippet": "A fast-paced underwater underdog story about keeping your head above water when you keep getting pulled under."
-  },
-  {
     "id": "6a95ce9b4579",
     "title": "Silver Tongue",
     "venue": "Hayes Theatre Co",
@@ -2734,22 +2622,6 @@
     "free_event": false,
     "source": "todaytix",
     "snippet": ""
-  },
-  {
-    "id": "53d03bf466c2",
-    "title": "Scenes From A Friendship",
-    "venue": "Old Fitz Theatre",
-    "venue_id": "old-fitz-theatre",
-    "suburb": "Woolloomooloo",
-    "genre": "play",
-    "status": "active",
-    "start_date": "2026-11-06",
-    "end_date": "2026-11-28",
-    "booking_url": "https://purchase.oldfitztheatre.com.au/EventAvailability?EventId=2201",
-    "price_from": null,
-    "free_event": false,
-    "source": "venue-feed",
-    "snippet": "A funny, tender and deeply moving play about the people who witness our lives, shape who we become and remind us of who we’ve always been."
   },
   {
     "id": "a8dfb1393f00",

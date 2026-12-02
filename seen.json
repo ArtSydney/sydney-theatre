@@ -97,13 +97,13 @@
       "suburb": "Sydney",
       "free_event": false,
       "price_from": 89,
-      "fetched_at": "2026-12-01T09:17:28.111517+00:00",
+      "fetched_at": "2026-12-02T15:58:29.828730+00:00",
       "sessions": [],
       "categories": [
         "theatre-dance-and-film"
       ],
       "booking_source": "todaytix",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "sightings": [
         {
           "source": "cityofsydney",
@@ -200,10 +200,10 @@
       "suburb": "",
       "free_event": false,
       "price_from": 65,
-      "fetched_at": "2026-12-01T09:17:28.111768+00:00",
+      "fetched_at": "2026-12-02T15:58:29.828962+00:00",
       "sessions": [],
       "booking_source": "todaytix",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "sightings": [
         {
           "source": "todaytix",
@@ -274,13 +274,13 @@
       "suburb": "Sydney",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:28.111220+00:00",
+      "fetched_at": "2026-12-02T15:58:29.828435+00:00",
       "sessions": [],
       "categories": [
         "theatre-dance-and-film"
       ],
       "booking_source": "todaytix",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "sightings": [
         {
           "source": "cityofsydney",
@@ -427,13 +427,13 @@
       "suburb": "Sydney",
       "free_event": false,
       "price_from": 71,
-      "fetched_at": "2026-12-01T09:17:28.111829+00:00",
+      "fetched_at": "2026-12-02T15:58:29.829020+00:00",
       "sessions": [],
       "categories": [
         "theatre-dance-and-film"
       ],
       "booking_source": "todaytix",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "sightings": [
         {
           "source": "cityofsydney",
@@ -488,14 +488,14 @@
       "suburb": "Moore Park",
       "free_event": false,
       "price_from": 64,
-      "fetched_at": "2026-12-01T09:17:28.111571+00:00",
+      "fetched_at": "2026-12-02T15:58:29.828781+00:00",
       "sessions": [],
       "categories": [
         "theatre-dance-and-film",
         "children-and-family"
       ],
       "booking_source": "todaytix",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "sightings": [
         {
           "source": "cityofsydney",
@@ -635,10 +635,10 @@
       "suburb": "",
       "free_event": false,
       "price_from": 94,
-      "fetched_at": "2026-12-01T09:17:28.111853+00:00",
+      "fetched_at": "2026-12-02T15:58:29.829044+00:00",
       "sessions": [],
       "booking_source": "todaytix",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "sightings": [
         {
           "source": "todaytix",
@@ -728,13 +728,13 @@
       "suburb": "Sydney",
       "free_event": false,
       "price_from": 64,
-      "fetched_at": "2026-12-01T09:17:28.111861+00:00",
+      "fetched_at": "2026-12-02T15:58:29.829051+00:00",
       "sessions": [],
       "categories": [
         "theatre-dance-and-film"
       ],
       "booking_source": "todaytix",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "sightings": [
         {
           "source": "cityofsydney",
@@ -843,13 +843,13 @@
       "suburb": "Sydney",
       "free_event": false,
       "price_from": 45,
-      "fetched_at": "2026-12-01T09:17:28.111634+00:00",
+      "fetched_at": "2026-12-02T15:58:29.828846+00:00",
       "sessions": [],
       "categories": [
         "theatre-dance-and-film"
       ],
       "booking_source": "todaytix",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "sightings": [
         {
           "source": "cityofsydney",
@@ -969,10 +969,10 @@
       "suburb": "Sydney",
       "free_event": false,
       "price_from": 84,
-      "fetched_at": "2026-12-01T09:17:28.111590+00:00",
+      "fetched_at": "2026-12-02T15:58:29.828800+00:00",
       "sessions": [],
       "booking_source": "todaytix",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "sightings": [
         {
           "source": "cityofsydney",
@@ -1011,10 +1011,10 @@
       "suburb": "",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:28.111882+00:00",
+      "fetched_at": "2026-12-02T15:58:29.829062+00:00",
       "sessions": [],
       "booking_source": "todaytix",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "sightings": [
         {
           "source": "todaytix",
@@ -1276,10 +1276,10 @@
       "suburb": "",
       "free_event": false,
       "price_from": 58,
-      "fetched_at": "2026-12-01T09:17:28.111479+00:00",
+      "fetched_at": "2026-12-02T15:58:29.828691+00:00",
       "sessions": [],
       "booking_source": "todaytix",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "sightings": [
         {
           "source": "todaytix",
@@ -4475,7 +4475,7 @@
       "venue": "City Recital Hall",
       "venue_id": "city-recital-hall",
       "genre": "opera",
-      "status": "active",
+      "status": "closed",
       "start_date": "2026-11-26",
       "end_date": "2026-12-02",
       "booking_url": "https://www.todaytix.com/sydney/shows/46243-semele-pinchgut",
@@ -4552,13 +4552,13 @@
       "suburb": "Kirribilli",
       "free_event": false,
       "price_from": 70,
-      "fetched_at": "2026-12-01T09:17:28.111550+00:00",
+      "fetched_at": "2026-12-02T15:58:29.828760+00:00",
       "sessions": [],
       "categories": [
         "theatre-dance-and-film"
       ],
       "booking_source": "todaytix",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "sightings": [
         {
           "source": "cityofsydney",
@@ -4716,10 +4716,10 @@
       "suburb": "",
       "free_event": false,
       "price_from": 74,
-      "fetched_at": "2026-12-01T09:17:28.111968+00:00",
+      "fetched_at": "2026-12-02T15:58:29.829136+00:00",
       "sessions": [],
       "booking_source": "todaytix",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "sightings": [
         {
           "source": "todaytix",
@@ -5254,13 +5254,13 @@
       "suburb": "Potts Point",
       "free_event": false,
       "price_from": 81,
-      "fetched_at": "2026-12-01T09:17:28.112258+00:00",
+      "fetched_at": "2026-12-02T15:58:29.829285+00:00",
       "sessions": [],
       "categories": [
         "theatre-dance-and-film"
       ],
       "booking_source": "todaytix",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "sightings": [
         {
           "source": "cityofsydney",
@@ -6051,10 +6051,10 @@
       "suburb": "",
       "free_event": false,
       "price_from": 54,
-      "fetched_at": "2026-12-01T09:17:28.111173+00:00",
+      "fetched_at": "2026-12-02T15:58:29.828389+00:00",
       "sessions": [],
       "booking_source": "todaytix",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "sightings": [
         {
           "source": "todaytix",
@@ -6731,14 +6731,14 @@
       "suburb": "Leichhardt",
       "free_event": false,
       "price_from": 35,
-      "fetched_at": "2026-12-01T09:17:28.111675+00:00",
+      "fetched_at": "2026-12-02T15:58:29.828886+00:00",
       "sessions": [],
       "categories": [
         "theatre-dance-and-film",
         "children-and-family"
       ],
       "booking_source": "todaytix",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "sightings": [
         {
           "source": "cityofsydney",
@@ -7211,10 +7211,10 @@
       "suburb": "",
       "free_event": false,
       "price_from": 94,
-      "fetched_at": "2026-12-01T09:17:28.112052+00:00",
+      "fetched_at": "2026-12-02T15:58:29.829251+00:00",
       "sessions": [],
       "booking_source": "todaytix",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "sightings": [
         {
           "source": "todaytix",
@@ -7242,10 +7242,10 @@
       "suburb": "",
       "free_event": false,
       "price_from": 68,
-      "fetched_at": "2026-12-01T09:17:28.112487+00:00",
+      "fetched_at": "2026-12-02T15:58:29.829670+00:00",
       "sessions": [],
       "booking_source": "todaytix",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "sightings": [
         {
           "source": "todaytix",
@@ -7273,10 +7273,10 @@
       "suburb": "",
       "free_event": false,
       "price_from": 84,
-      "fetched_at": "2026-12-01T09:17:28.112115+00:00",
+      "fetched_at": "2026-12-02T15:58:29.829267+00:00",
       "sessions": [],
       "booking_source": "todaytix",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "sightings": [
         {
           "source": "todaytix",
@@ -7304,10 +7304,10 @@
       "suburb": "",
       "free_event": false,
       "price_from": 74,
-      "fetched_at": "2026-12-01T09:17:28.112216+00:00",
+      "fetched_at": "2026-12-02T15:58:29.829420+00:00",
       "sessions": [],
       "booking_source": "todaytix",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "sightings": [
         {
           "source": "todaytix",
@@ -7689,14 +7689,14 @@
       "suburb": "Sydney",
       "free_event": false,
       "price_from": 79.9,
-      "fetched_at": "2026-12-01T09:17:28.112143+00:00",
+      "fetched_at": "2026-12-02T15:58:29.829231+00:00",
       "sessions": [],
       "categories": [
         "theatre-dance-and-film",
         "children-and-family"
       ],
       "booking_source": "todaytix",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "sightings": [
         {
           "source": "cityofsydney",
@@ -8309,11 +8309,11 @@
       "suburb": "Woolloomooloo",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:30.185105+00:00",
+      "fetched_at": "2026-12-02T15:58:31.787890+00:00",
       "categories": [],
       "sessions": [],
       "booking_source": "venue-feed",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "sightings": [
         {
           "source": "venue-feed",
@@ -8437,11 +8437,11 @@
       "suburb": "Woolloomooloo",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:30.185154+00:00",
+      "fetched_at": "2026-12-02T15:58:31.787940+00:00",
       "categories": [],
       "sessions": [],
       "booking_source": "venue-feed",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "sightings": [
         {
           "source": "venue-feed",
@@ -8501,11 +8501,11 @@
       "suburb": "Woolloomooloo",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:30.185190+00:00",
+      "fetched_at": "2026-12-02T15:58:31.787975+00:00",
       "categories": [],
       "sessions": [],
       "booking_source": "venue-feed",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "sightings": [
         {
           "source": "venue-feed",
@@ -8757,11 +8757,11 @@
       "suburb": "Woolloomooloo",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:30.185302+00:00",
+      "fetched_at": "2026-12-02T15:58:31.788086+00:00",
       "categories": [],
       "sessions": [],
       "booking_source": "venue-feed",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "sightings": [
         {
           "source": "venue-feed",
@@ -8821,7 +8821,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.202353+00:00",
+      "fetched_at": "2026-12-02T15:58:36.070974+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -8834,7 +8834,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "063eab347cad": {
@@ -8843,7 +8843,7 @@
       "venue": "The Pavilion Performing Arts Centre",
       "venue_id": "the-pavilion-performing-arts-centre",
       "genre": "play",
-      "status": "active",
+      "status": "closed",
       "start_date": "2026-12-01",
       "end_date": "2026-12-01",
       "booking_url": "https://thepavilionarts.au/",
@@ -8853,7 +8853,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.202387+00:00",
+      "fetched_at": "2026-12-02T15:58:36.071007+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -8866,7 +8866,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "d44f8a07252f": {
@@ -8917,7 +8917,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.202438+00:00",
+      "fetched_at": "2026-12-02T15:58:36.071058+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -8930,7 +8930,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "1d87b0018eaf": {
@@ -9013,7 +9013,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.202493+00:00",
+      "fetched_at": "2026-12-02T15:58:36.071112+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -9026,7 +9026,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "90c34eb6fad5": {
@@ -9109,7 +9109,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.202591+00:00",
+      "fetched_at": "2026-12-02T15:58:36.071208+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -9122,7 +9122,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "81fe65c63a14": {
@@ -9237,7 +9237,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.202621+00:00",
+      "fetched_at": "2026-12-02T15:58:36.071237+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -9250,7 +9250,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "0ac250d9cb25": {
@@ -9269,7 +9269,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.202674+00:00",
+      "fetched_at": "2026-12-02T15:58:36.071289+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -9282,7 +9282,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "e46e3133d917": {
@@ -9333,7 +9333,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.202929+00:00",
+      "fetched_at": "2026-12-02T15:58:36.071548+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -9346,7 +9346,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "66c9f1a9087f": {
@@ -9397,7 +9397,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.203031+00:00",
+      "fetched_at": "2026-12-02T15:58:36.071638+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -9410,7 +9410,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "aabf47e7f672": {
@@ -10525,7 +10525,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.925249+00:00",
+      "fetched_at": "2026-12-02T15:58:33.749558+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -10538,7 +10538,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/write-together-rise-together/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "6fcc57152398": {
@@ -10644,7 +10644,7 @@
       "venue_id": "riverside-theatres",
       "genre": "play",
       "status": "active",
-      "start_date": "2026-12-02",
+      "start_date": "2026-12-03",
       "end_date": "2026-12-05",
       "booking_url": "https://riversideparramatta.com.au/whats-on/ruins/",
       "source": "venue-feed",
@@ -10653,7 +10653,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": 38.75,
-      "fetched_at": "2026-12-01T09:17:31.925183+00:00",
+      "fetched_at": "2026-12-02T15:58:33.749492+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -10669,12 +10669,12 @@
           "source": "venue-feed",
           "title": "Ruins / أطلال",
           "venue": "Riverside Theatres",
-          "start_date": "2026-12-02",
+          "start_date": "2026-12-03",
           "end_date": "2026-12-05",
           "url": "https://riversideparramatta.com.au/whats-on/ruins/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "b04da46f4ede": {
@@ -10693,7 +10693,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.925415+00:00",
+      "fetched_at": "2026-12-02T15:58:33.749723+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -10706,7 +10706,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/the-greatest-christmas-show/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "0f72f48b078d": {
@@ -10725,7 +10725,7 @@
       "suburb": "",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:32.763773+00:00",
+      "fetched_at": "2026-12-02T15:58:34.545685+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -10738,7 +10738,7 @@
           "url": "https://opera.org.au/whats-on/sydney"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "1fd0c9eedd65": {
@@ -10757,7 +10757,7 @@
       "suburb": "",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:32.763810+00:00",
+      "fetched_at": "2026-12-02T15:58:34.545723+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -10770,7 +10770,7 @@
           "url": "https://opera.org.au/whats-on/sydney"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "48c2e61717a7": {
@@ -10789,7 +10789,7 @@
       "suburb": "",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:32.763838+00:00",
+      "fetched_at": "2026-12-02T15:58:34.545749+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -10802,7 +10802,7 @@
           "url": "https://opera.org.au/whats-on/sydney"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "a2327720cde5": {
@@ -10821,7 +10821,7 @@
       "suburb": "Sydney",
       "free_event": false,
       "price_from": 84,
-      "fetched_at": "2026-12-01T09:17:32.763857+00:00",
+      "fetched_at": "2026-12-02T15:58:34.545768+00:00",
       "categories": [
         "theatre-dance-and-film"
       ],
@@ -10852,7 +10852,7 @@
           "url": "https://opera.org.au/whats-on/sydney"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "8f98171ea8fc": {
@@ -10871,7 +10871,7 @@
       "suburb": "Sydney",
       "free_event": false,
       "price_from": 84,
-      "fetched_at": "2026-12-01T09:17:32.763878+00:00",
+      "fetched_at": "2026-12-02T15:58:34.545788+00:00",
       "categories": [
         "theatre-dance-and-film"
       ],
@@ -10902,7 +10902,7 @@
           "url": "https://opera.org.au/whats-on/sydney"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "23eb76e4db42": {
@@ -10921,7 +10921,7 @@
       "suburb": "Sydney",
       "free_event": false,
       "price_from": 84,
-      "fetched_at": "2026-12-01T09:17:32.763899+00:00",
+      "fetched_at": "2026-12-02T15:58:34.545810+00:00",
       "categories": [
         "theatre-dance-and-film"
       ],
@@ -10952,7 +10952,7 @@
           "url": "https://opera.org.au/whats-on/sydney"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "9ba9df8cfaf7": {
@@ -10971,7 +10971,7 @@
       "suburb": "Sydney",
       "free_event": false,
       "price_from": 84,
-      "fetched_at": "2026-12-01T09:17:32.763938+00:00",
+      "fetched_at": "2026-12-02T15:58:34.545848+00:00",
       "categories": [
         "theatre-dance-and-film"
       ],
@@ -11002,7 +11002,7 @@
           "url": "https://opera.org.au/whats-on/sydney"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "268d66b05323": {
@@ -11021,7 +11021,7 @@
       "suburb": "Sydney",
       "free_event": false,
       "price_from": 84,
-      "fetched_at": "2026-12-01T09:17:32.763973+00:00",
+      "fetched_at": "2026-12-02T15:58:34.545870+00:00",
       "categories": [
         "theatre-dance-and-film"
       ],
@@ -11052,7 +11052,7 @@
           "url": "https://opera.org.au/whats-on/sydney"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "794d562f8d87": {
@@ -11071,7 +11071,7 @@
       "suburb": "Sydney",
       "free_event": false,
       "price_from": 84,
-      "fetched_at": "2026-12-01T09:17:32.764053+00:00",
+      "fetched_at": "2026-12-02T15:58:34.545950+00:00",
       "categories": [
         "theatre-dance-and-film"
       ],
@@ -11102,7 +11102,7 @@
           "url": "https://opera.org.au/whats-on/sydney"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "833436fd33fc": {
@@ -11121,7 +11121,7 @@
       "suburb": "Sydney",
       "free_event": false,
       "price_from": 84,
-      "fetched_at": "2026-12-01T09:17:32.764080+00:00",
+      "fetched_at": "2026-12-02T15:58:34.545976+00:00",
       "categories": [
         "theatre-dance-and-film",
         "children-and-family"
@@ -11153,7 +11153,7 @@
           "url": "https://opera.org.au/whats-on/sydney"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "92aee59cba38": {
@@ -11172,7 +11172,7 @@
       "suburb": "Sydney",
       "free_event": false,
       "price_from": 84,
-      "fetched_at": "2026-12-01T09:17:32.764095+00:00",
+      "fetched_at": "2026-12-02T15:58:34.545991+00:00",
       "categories": [
         "theatre-dance-and-film"
       ],
@@ -11203,7 +11203,7 @@
           "url": "https://opera.org.au/whats-on/sydney"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "0954a5571d86": {
@@ -11222,7 +11222,7 @@
       "suburb": "Sydney",
       "free_event": false,
       "price_from": 84,
-      "fetched_at": "2026-12-01T09:17:32.764115+00:00",
+      "fetched_at": "2026-12-02T15:58:34.546009+00:00",
       "categories": [
         "theatre-dance-and-film"
       ],
@@ -11253,7 +11253,7 @@
           "url": "https://opera.org.au/whats-on/sydney"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "4ad24e65fafc": {
@@ -11272,7 +11272,7 @@
       "suburb": "",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:32.764152+00:00",
+      "fetched_at": "2026-12-02T15:58:34.546045+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -11285,7 +11285,7 @@
           "url": "https://opera.org.au/whats-on/sydney"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "c055b8316064": {
@@ -11336,7 +11336,7 @@
       "suburb": "Woolloomooloo",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:30.185238+00:00",
+      "fetched_at": "2026-12-02T15:58:31.788023+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -11349,7 +11349,7 @@
           "url": "https://purchase.oldfitztheatre.com.au/EventAvailability?EventId=5201"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "e0f21c5c757a": {
@@ -11537,7 +11537,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.203952+00:00",
+      "fetched_at": "2026-12-02T15:58:36.072551+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -11550,7 +11550,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "f8a8a77b888f": {
@@ -11633,7 +11633,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.925741+00:00",
+      "fetched_at": "2026-12-02T15:58:33.750046+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -11646,7 +11646,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/the-quizzical-mr-jeff/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "372651ebe697": {
@@ -11665,7 +11665,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.203427+00:00",
+      "fetched_at": "2026-12-02T15:58:36.072034+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -11678,7 +11678,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "add4dd5787e1": {
@@ -11697,7 +11697,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.203603+00:00",
+      "fetched_at": "2026-12-02T15:58:36.072207+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -11710,7 +11710,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "498a628f5e62": {
@@ -11928,7 +11928,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.202860+00:00",
+      "fetched_at": "2026-12-02T15:58:36.071481+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -11941,7 +11941,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "c179d3f8dd37": {
@@ -12027,7 +12027,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.203498+00:00",
+      "fetched_at": "2026-12-02T15:58:36.072103+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -12040,7 +12040,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "1905104c5367": {
@@ -12128,7 +12128,7 @@
       "suburb": "",
       "free_event": false,
       "price_from": 86,
-      "fetched_at": "2026-12-01T09:17:28.112476+00:00",
+      "fetched_at": "2026-12-02T15:58:29.829681+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -12141,7 +12141,7 @@
           "url": "https://www.todaytix.com/sydney/shows/45273-wake-in-fright-griffin-theatre-2026"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "todaytix"
     },
     "19a38855609c": {
@@ -12461,7 +12461,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.926242+00:00",
+      "fetched_at": "2026-12-02T15:58:33.750547+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -12474,7 +12474,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/hamlet-dickinson-symposium/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "8278306e2ccf": {
@@ -12493,7 +12493,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.926277+00:00",
+      "fetched_at": "2026-12-02T15:58:33.750580+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -12506,7 +12506,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/othello-symposium/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "5c50148313f3": {
@@ -12525,7 +12525,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.926316+00:00",
+      "fetched_at": "2026-12-02T15:58:33.750619+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -12538,7 +12538,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/henry-iv-part-1-symposium/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "20aa50b3705b": {
@@ -12589,7 +12589,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.926397+00:00",
+      "fetched_at": "2026-12-02T15:58:33.750665+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -12602,7 +12602,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/julius-caesar-the-prince-symposium/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "401530785d1c": {
@@ -12621,7 +12621,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.926432+00:00",
+      "fetched_at": "2026-12-02T15:58:33.750700+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -12634,7 +12634,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/the-tempest-symposium/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "7b3dc25b9253": {
@@ -12850,7 +12850,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.925372+00:00",
+      "fetched_at": "2026-12-02T15:58:33.749680+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -12863,7 +12863,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/collide/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "723f93f22f49": {
@@ -12882,7 +12882,7 @@
       "suburb": "",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:32.764134+00:00",
+      "fetched_at": "2026-12-02T15:58:34.546027+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -12895,7 +12895,7 @@
           "url": "https://opera.org.au/whats-on/sydney"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "d9e2abd2b8b1": {
@@ -12914,7 +12914,7 @@
       "suburb": "Woolloomooloo",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:30.185214+00:00",
+      "fetched_at": "2026-12-02T15:58:31.787999+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -12927,7 +12927,7 @@
           "url": "https://purchase.oldfitztheatre.com.au/EventAvailability?EventId=6601"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "9eaa1328f256": {
@@ -12946,7 +12946,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.203289+00:00",
+      "fetched_at": "2026-12-02T15:58:36.071895+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -12959,7 +12959,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "8b966d08f7be": {
@@ -13115,7 +13115,7 @@
       "suburb": "Woolloomooloo",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:30.185283+00:00",
+      "fetched_at": "2026-12-02T15:58:31.788067+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -13128,7 +13128,7 @@
           "url": "https://purchase.oldfitztheatre.com.au/EventAvailability?EventId=6801"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "59e40dc14c97": {
@@ -13475,7 +13475,7 @@
       "suburb": "Alexandria",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.926117+00:00",
+      "fetched_at": "2026-12-02T15:58:33.750421+00:00",
       "categories": [
         "theatre-dance-and-film"
       ],
@@ -13498,7 +13498,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/its-iconic/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "9500ecd9e786": {
@@ -13507,7 +13507,7 @@
       "venue": "Riverside Theatres",
       "venue_id": "riverside-theatres",
       "genre": "play",
-      "status": "active",
+      "status": "closed",
       "start_date": "2026-12-01",
       "end_date": "2026-12-01",
       "booking_url": "https://riversideparramatta.com.au/whats-on/seniors-christmas-celebration/",
@@ -13549,7 +13549,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.925703+00:00",
+      "fetched_at": "2026-12-02T15:58:33.750010+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -13562,7 +13562,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/the-boy-who-found-his-way-home/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "502c93438354": {
@@ -13581,7 +13581,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.925800+00:00",
+      "fetched_at": "2026-12-02T15:58:33.750105+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -13594,7 +13594,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/a-loved-woman/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "6bcff08c68ab": {
@@ -13683,7 +13683,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.202516+00:00",
+      "fetched_at": "2026-12-02T15:58:36.071134+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -13696,7 +13696,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "69a24cfbcbae": {
@@ -13916,7 +13916,7 @@
       "suburb": "",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:28.111872+00:00",
+      "fetched_at": "2026-12-02T15:58:29.829080+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -13929,7 +13929,7 @@
           "url": "https://www.todaytix.com/sydney/shows/36637-blanc-de-blanc-encore-at-the-grand-electric-sydney"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "todaytix"
     },
     "402e475cbae2": {
@@ -13982,7 +13982,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.202419+00:00",
+      "fetched_at": "2026-12-02T15:58:36.071039+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -13995,7 +13995,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "6a8210de351b": {
@@ -14014,7 +14014,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.203065+00:00",
+      "fetched_at": "2026-12-02T15:58:36.071672+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -14027,7 +14027,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "2b02e16f86b7": {
@@ -14046,7 +14046,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.203928+00:00",
+      "fetched_at": "2026-12-02T15:58:36.072534+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -14059,7 +14059,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "0f372239da72": {
@@ -14078,7 +14078,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.925477+00:00",
+      "fetched_at": "2026-12-02T15:58:33.749785+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -14091,7 +14091,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/a-very-cabaret-christmas/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "a4b2f5272d33": {
@@ -14110,7 +14110,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.925768+00:00",
+      "fetched_at": "2026-12-02T15:58:33.750074+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -14123,7 +14123,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/duo-ruut/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "2174fe20bdc1": {
@@ -14142,7 +14142,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.925834+00:00",
+      "fetched_at": "2026-12-02T15:58:33.750151+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -14155,7 +14155,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/piano-bar-by-request/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "a2761eea97ee": {
@@ -14174,7 +14174,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.925861+00:00",
+      "fetched_at": "2026-12-02T15:58:33.750178+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -14187,7 +14187,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/zodiac/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "fa1d6a4ef054": {
@@ -14206,7 +14206,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.925904+00:00",
+      "fetched_at": "2026-12-02T15:58:33.750211+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -14219,7 +14219,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/emma-pask-quartet/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "b232ba1d32f2": {
@@ -14302,7 +14302,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": 80,
-      "fetched_at": "2026-12-01T09:17:31.926051+00:00",
+      "fetched_at": "2026-12-02T15:58:33.750345+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -14323,7 +14323,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/peter-allen-not-the-boy-next-door/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "c0b4a0b6742c": {
@@ -14342,7 +14342,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.926087+00:00",
+      "fetched_at": "2026-12-02T15:58:33.750393+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -14355,7 +14355,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/slurs-from-the-heart/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "0567ea7b6e82": {
@@ -14374,7 +14374,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.926171+00:00",
+      "fetched_at": "2026-12-02T15:58:33.750476+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -14387,7 +14387,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/a-beginners-guide-to-ancient-egypt/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "423cf5690705": {
@@ -15084,7 +15084,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.203197+00:00",
+      "fetched_at": "2026-12-02T15:58:36.071805+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -15097,7 +15097,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "0f815d23f677": {
@@ -15116,7 +15116,7 @@
       "suburb": "",
       "free_event": false,
       "price_from": 91,
-      "fetched_at": "2026-12-01T09:17:28.111915+00:00",
+      "fetched_at": "2026-12-02T15:58:29.829104+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -15129,7 +15129,7 @@
           "url": "https://www.todaytix.com/sydney/shows/48465-disneys-moana-live-to-film"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "todaytix"
     },
     "db2b45f9896c": {
@@ -15212,7 +15212,7 @@
       "suburb": "",
       "free_event": false,
       "price_from": 99,
-      "fetched_at": "2026-12-01T09:17:28.111500+00:00",
+      "fetched_at": "2026-12-02T15:58:29.828713+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -15225,7 +15225,7 @@
           "url": "https://www.todaytix.com/sydney/shows/47855-titanic-live-in-concert"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "todaytix"
     },
     "140ddec877c1": {
@@ -15441,7 +15441,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.202630+00:00",
+      "fetched_at": "2026-12-02T15:58:36.071246+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -15454,7 +15454,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "93871dad66ff": {
@@ -15473,7 +15473,7 @@
       "suburb": "",
       "free_event": false,
       "price_from": 120,
-      "fetched_at": "2026-12-01T09:17:28.112465+00:00",
+      "fetched_at": "2026-12-02T15:58:29.829565+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -15486,7 +15486,7 @@
           "url": "https://www.todaytix.com/sydney/shows/47993-an-evening-on-broadway"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "todaytix"
     },
     "cddeea1d57e3": {
@@ -15505,7 +15505,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.926005+00:00",
+      "fetched_at": "2026-12-02T15:58:33.750299+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -15518,7 +15518,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/nalinam/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "4afa2c2282d0": {
@@ -15537,7 +15537,7 @@
       "suburb": "",
       "free_event": false,
       "price_from": 65,
-      "fetched_at": "2026-12-01T09:17:28.111609+00:00",
+      "fetched_at": "2026-12-02T15:58:29.828819+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -15550,7 +15550,7 @@
           "url": "https://www.todaytix.com/sydney/shows/48533-as-you-like-it-bell-shakespeare-2027"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "todaytix"
     },
     "fabb1d474de5": {
@@ -15601,7 +15601,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.925337+00:00",
+      "fetched_at": "2026-12-02T15:58:33.749645+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -15614,7 +15614,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/reflection/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "d9b1feceb4b1": {
@@ -15664,7 +15664,7 @@
       "suburb": "",
       "free_event": false,
       "price_from": 44,
-      "fetched_at": "2026-12-01T09:17:28.112330+00:00",
+      "fetched_at": "2026-12-02T15:58:29.829548+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -15677,7 +15677,7 @@
           "url": "https://www.todaytix.com/sydney/shows/47850-lunchtime-classics-with-the-sydney-symphony"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "todaytix"
     },
     "6c0d6f36d41e": {
@@ -15760,7 +15760,7 @@
       "suburb": "",
       "free_event": false,
       "price_from": 54,
-      "fetched_at": "2026-12-01T09:17:28.112423+00:00",
+      "fetched_at": "2026-12-02T15:58:29.829659+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -15773,7 +15773,7 @@
           "url": "https://www.todaytix.com/sydney/shows/47853-dance-classics-with-the-sydney-symphony"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "todaytix"
     },
     "85fc50e06454": {
@@ -15792,7 +15792,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.925525+00:00",
+      "fetched_at": "2026-12-02T15:58:33.749833+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -15805,7 +15805,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/icon26-elevate-next-gen/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "59edfa9329e7": {
@@ -15888,7 +15888,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.203846+00:00",
+      "fetched_at": "2026-12-02T15:58:36.072454+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -15901,7 +15901,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "b5c098c64cc5": {
@@ -15952,7 +15952,7 @@
       "suburb": "Woolloomooloo",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:30.185133+00:00",
+      "fetched_at": "2026-12-02T15:58:31.787919+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -15965,7 +15965,7 @@
           "url": "https://purchase.oldfitztheatre.com.au/EventAvailability?EventId=7001"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "987503463f6b": {
@@ -15984,7 +15984,7 @@
       "suburb": "Woolloomooloo",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:30.185264+00:00",
+      "fetched_at": "2026-12-02T15:58:31.788049+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -15997,7 +15997,7 @@
           "url": "https://purchase.oldfitztheatre.com.au/EventAvailability?EventId=7201"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "dd9950bedfe3": {
@@ -16016,7 +16016,7 @@
       "suburb": "Woolloomooloo",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:30.185315+00:00",
+      "fetched_at": "2026-12-02T15:58:31.788100+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -16029,7 +16029,7 @@
           "url": "https://purchase.oldfitztheatre.com.au/EventAvailability?EventId=7401"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "25bcb8c7dffc": {
@@ -16048,7 +16048,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.925298+00:00",
+      "fetched_at": "2026-12-02T15:58:33.749607+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -16061,7 +16061,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/the-next-chapter/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "e4f00638b8a1": {
@@ -16080,7 +16080,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.926617+00:00",
+      "fetched_at": "2026-12-02T15:58:33.750883+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -16093,7 +16093,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/prometheus/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "80f050303f8b": {
@@ -16112,7 +16112,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.202909+00:00",
+      "fetched_at": "2026-12-02T15:58:36.071528+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -16125,7 +16125,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "c34245a20187": {
@@ -16144,7 +16144,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.203050+00:00",
+      "fetched_at": "2026-12-02T15:58:36.071657+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -16157,7 +16157,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "583fea53729b": {
@@ -16176,7 +16176,7 @@
       "suburb": "",
       "free_event": false,
       "price_from": 78,
-      "fetched_at": "2026-12-01T09:17:28.111924+00:00",
+      "fetched_at": "2026-12-02T15:58:29.829218+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -16189,7 +16189,7 @@
           "url": "https://www.todaytix.com/sydney/shows/48114-cinderella"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "todaytix"
     },
     "4d136a61651b": {
@@ -16208,7 +16208,7 @@
       "suburb": "",
       "free_event": false,
       "price_from": 108,
-      "fetched_at": "2026-12-01T09:17:28.111889+00:00",
+      "fetched_at": "2026-12-02T15:58:29.829070+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -16221,7 +16221,7 @@
           "url": "https://www.todaytix.com/sydney/shows/48111-swan-lake-tab"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "todaytix"
     },
     "1c2243f4c425": {
@@ -16272,7 +16272,7 @@
       "suburb": "",
       "free_event": false,
       "price_from": 49,
-      "fetched_at": "2026-12-01T09:17:28.112246+00:00",
+      "fetched_at": "2026-12-02T15:58:29.829390+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -16285,7 +16285,7 @@
           "url": "https://www.todaytix.com/sydney/shows/48084-a-classical-christmas"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "todaytix"
     },
     "3dc69d4b83a0": {
@@ -16336,7 +16336,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.202761+00:00",
+      "fetched_at": "2026-12-02T15:58:36.071382+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -16349,7 +16349,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "3d4358e6676f": {
@@ -16400,7 +16400,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.926203+00:00",
+      "fetched_at": "2026-12-02T15:58:33.750508+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -16413,7 +16413,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/magic-beach/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "86ff8c80cf04": {
@@ -16432,7 +16432,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.926538+00:00",
+      "fetched_at": "2026-12-02T15:58:33.750804+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -16445,7 +16445,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/where-to-hide-a-star/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "b8df5e8979c5": {
@@ -16464,7 +16464,7 @@
       "suburb": "",
       "free_event": false,
       "price_from": 45,
-      "fetched_at": "2026-12-01T09:17:28.112129+00:00",
+      "fetched_at": "2026-12-02T15:58:29.829245+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -16477,7 +16477,7 @@
           "url": "https://www.todaytix.com/sydney/shows/48558-angela-hewitt-recital"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "todaytix"
     },
     "8394478f05cc": {
@@ -16560,7 +16560,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.925621+00:00",
+      "fetched_at": "2026-12-02T15:58:33.749929+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -16573,7 +16573,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/press-play/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "48741a7e6fd9": {
@@ -16592,7 +16592,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.925935+00:00",
+      "fetched_at": "2026-12-02T15:58:33.750240+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -16605,7 +16605,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/goat-yarns-a-lunar-new-year-festival/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "3d40c5ce79ce": {
@@ -16624,7 +16624,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.926467+00:00",
+      "fetched_at": "2026-12-02T15:58:33.750734+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -16637,7 +16637,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/the-girl-who-glows/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "d0b18a584700": {
@@ -16656,7 +16656,7 @@
       "suburb": "",
       "free_event": false,
       "price_from": 73,
-      "fetched_at": "2026-12-01T09:17:28.111653+00:00",
+      "fetched_at": "2026-12-02T15:58:29.828864+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -16669,7 +16669,7 @@
           "url": "https://www.todaytix.com/sydney/shows/47882-vikingur-olafsson-returns"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "todaytix"
     },
     "b84501969d02": {
@@ -16688,7 +16688,7 @@
       "suburb": "",
       "free_event": false,
       "price_from": 73,
-      "fetched_at": "2026-12-01T09:17:28.111715+00:00",
+      "fetched_at": "2026-12-02T15:58:29.828911+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -16701,7 +16701,7 @@
           "url": "https://www.todaytix.com/sydney/shows/47874-simone-young-and-gautier-capucon"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "todaytix"
     },
     "335cdc80f8f1": {
@@ -16720,7 +16720,7 @@
       "suburb": "",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:28.111245+00:00",
+      "fetched_at": "2026-12-02T15:58:29.828459+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -16733,7 +16733,7 @@
           "url": "https://www.todaytix.com/sydney/shows/48705-mrs-doubtfire-the-musical-sydney"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "todaytix"
     },
     "69b73f184d5c": {
@@ -16752,7 +16752,7 @@
       "suburb": "",
       "free_event": false,
       "price_from": 26,
-      "fetched_at": "2026-12-01T09:17:28.112098+00:00",
+      "fetched_at": "2026-12-02T15:58:29.829464+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -16765,7 +16765,7 @@
           "url": "https://www.todaytix.com/sydney/shows/48650-jenny-tian-when-life-gives-you-oranges-concourse"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "todaytix"
     },
     "abf610c53d0e": {
@@ -16784,7 +16784,7 @@
       "suburb": "",
       "free_event": false,
       "price_from": 74.3,
-      "fetched_at": "2026-12-01T09:17:28.111803+00:00",
+      "fetched_at": "2026-12-02T15:58:29.828992+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -16797,7 +16797,7 @@
           "url": "https://www.todaytix.com/sydney/shows/48568-cirque-empire"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "todaytix"
     },
     "bf5c79b90684": {
@@ -16848,7 +16848,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.925591+00:00",
+      "fetched_at": "2026-12-02T15:58:33.749900+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -16861,7 +16861,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/infamy/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "1bc5c3a051d9": {
@@ -16880,7 +16880,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.925976+00:00",
+      "fetched_at": "2026-12-02T15:58:33.750272+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -16893,7 +16893,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/raw-comedy/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "2d391313e956": {
@@ -16912,7 +16912,7 @@
       "suburb": "Parramatta",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:31.925563+00:00",
+      "fetched_at": "2026-12-02T15:58:33.749871+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -16925,7 +16925,7 @@
           "url": "https://riversideparramatta.com.au/whats-on/written-in-the-stars/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "42d8f780b79f": {
@@ -16944,7 +16944,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.202554+00:00",
+      "fetched_at": "2026-12-02T15:58:36.071171+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -16957,7 +16957,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "a258b4d5887b": {
@@ -16976,7 +16976,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.203526+00:00",
+      "fetched_at": "2026-12-02T15:58:36.072131+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -16989,7 +16989,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "d7fbbcefb4b3": {
@@ -17008,7 +17008,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.203151+00:00",
+      "fetched_at": "2026-12-02T15:58:36.071759+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -17021,7 +17021,7 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "booking_source": "venue-feed"
     },
     "3ce5546a27d0": {
@@ -17040,7 +17040,7 @@
       "suburb": "Sutherland",
       "free_event": false,
       "price_from": null,
-      "fetched_at": "2026-12-01T09:17:34.203787+00:00",
+      "fetched_at": "2026-12-02T15:58:36.072396+00:00",
       "categories": [],
       "sessions": [],
       "sightings": [
@@ -17053,7 +17053,101 @@
           "url": "https://thepavilionarts.au/"
         }
       ],
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-03",
+      "booking_source": "venue-feed"
+    },
+    "44135681526b-belvoir-st-theatre": {
+      "id": "44135681526b-belvoir-st-theatre",
+      "title": "The Lark",
+      "venue": "Upstairs Theatre | Belvoir St Theatre",
+      "venue_id": "belvoir-st-theatre",
+      "genre": "play",
+      "status": "active",
+      "start_date": "2027-02-10",
+      "end_date": "2027-03-07",
+      "booking_url": "https://www.todaytix.com/sydney/shows/48132-the-lark",
+      "source": "todaytix",
+      "source_url": "https://www.todaytix.com/sydney/shows/48132-the-lark",
+      "snippet": "",
+      "suburb": "",
+      "free_event": false,
+      "price_from": 63,
+      "fetched_at": "2026-12-02T15:58:29.829312+00:00",
+      "categories": [],
+      "sessions": [],
+      "sightings": [
+        {
+          "source": "todaytix",
+          "title": "The Lark",
+          "venue": "Upstairs Theatre | Belvoir St Theatre",
+          "start_date": "2027-02-10",
+          "end_date": "2027-03-07",
+          "url": "https://www.todaytix.com/sydney/shows/48132-the-lark"
+        }
+      ],
+      "last_seen": "2026-12-03"
+    },
+    "a44ac68fd658": {
+      "id": "a44ac68fd658",
+      "title": "Game. Set. Match.",
+      "venue": "Upstairs Theatre | Belvoir St Theatre",
+      "venue_id": "belvoir-st-theatre",
+      "genre": "play",
+      "status": "active",
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-23",
+      "booking_url": "https://www.todaytix.com/sydney/shows/48130-game-set-match",
+      "source": "todaytix",
+      "source_url": "https://www.todaytix.com/sydney/shows/48130-game-set-match",
+      "snippet": "",
+      "suburb": "",
+      "free_event": false,
+      "price_from": 83,
+      "fetched_at": "2026-12-02T15:58:29.829586+00:00",
+      "categories": [],
+      "sessions": [],
+      "sightings": [
+        {
+          "source": "todaytix",
+          "title": "Game. Set. Match.",
+          "venue": "Upstairs Theatre | Belvoir St Theatre",
+          "start_date": "2027-01-07",
+          "end_date": "2027-01-23",
+          "url": "https://www.todaytix.com/sydney/shows/48130-game-set-match"
+        }
+      ],
+      "last_seen": "2026-12-03"
+    },
+    "48d57a142db0": {
+      "id": "48d57a142db0",
+      "title": "A Clockwork Orange",
+      "venue": "Upstairs Theatre | Belvoir St Theatre",
+      "venue_id": "belvoir-st-theatre",
+      "genre": "play",
+      "status": "active",
+      "start_date": "2027-05-08",
+      "end_date": "2027-06-06",
+      "booking_url": "https://www.todaytix.com/sydney/shows/48134-a-clockwork-orange-bst27",
+      "source": "todaytix",
+      "source_url": "https://www.todaytix.com/sydney/shows/48134-a-clockwork-orange-bst27",
+      "snippet": "",
+      "suburb": "",
+      "free_event": false,
+      "price_from": 63,
+      "fetched_at": "2026-12-02T15:58:29.829708+00:00",
+      "categories": [],
+      "sessions": [],
+      "sightings": [
+        {
+          "source": "todaytix",
+          "title": "A Clockwork Orange",
+          "venue": "Upstairs Theatre | Belvoir St Theatre",
+          "start_date": "2027-05-08",
+          "end_date": "2027-06-06",
+          "url": "https://www.todaytix.com/sydney/shows/48134-a-clockwork-orange-bst27"
+        }
+      ],
+      "last_seen": "2026-12-03"
     }
   },
   "__dedup_index__": {
@@ -17611,8 +17705,11 @@
     "42d8f780b79f": "42d8f780b79f",
     "a258b4d5887b": "a258b4d5887b",
     "d7fbbcefb4b3": "d7fbbcefb4b3",
+    "3ce5546a27d0": "3ce5546a27d0",
+    "44135681526b-belvoir-st-theatre": "44135681526b-belvoir-st-theatre",
     "7322b7408fc6": "51bd00de8fad",
-    "3ce5546a27d0": "3ce5546a27d0"
+    "a44ac68fd658": "a44ac68fd658",
+    "48d57a142db0": "48d57a142db0"
   },
   "__notified__": {},
   "__key_version__": 2

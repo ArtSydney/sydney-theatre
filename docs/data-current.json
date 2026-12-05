@@ -576,6 +576,22 @@
     "snippet": ""
   },
   {
+    "id": "64372dfbfdfe",
+    "title": "Sydney Comedy Festival Gala",
+    "venue": "The Pavilion Performing Arts Centre",
+    "venue_id": "the-pavilion-performing-arts-centre",
+    "suburb": "Sutherland",
+    "genre": "comedy",
+    "status": "active",
+    "start_date": "2027-05-12",
+    "end_date": "2027-05-12",
+    "booking_url": "https://thepavilionarts.au/",
+    "price_from": null,
+    "free_event": false,
+    "source": "venue-feed",
+    "snippet": "The Sydney Comedy Festival is back, and what better way to kick things off than with the Sydney Comedy Festival Gala - the city’s night of nights!"
+  },
+  {
     "id": "8278306e2ccf",
     "title": "Othello Symposium",
     "venue": "Riverside Theatres",
@@ -720,6 +736,38 @@
     "snippet": "Can you feel it? Things are coming to a head. \r\nFortunately they’re funny things, and it’s my head they’re coming to!"
   },
   {
+    "id": "6fca917b1a1e",
+    "title": "John Cruckshank - Puzzles",
+    "venue": "The Pavilion Performing Arts Centre",
+    "venue_id": "the-pavilion-performing-arts-centre",
+    "suburb": "Sutherland",
+    "genre": "comedy",
+    "status": "active",
+    "start_date": "2027-04-30",
+    "end_date": "2027-04-30",
+    "booking_url": "https://thepavilionarts.au/",
+    "price_from": null,
+    "free_event": false,
+    "source": "venue-feed",
+    "snippet": "The man behind the iconic mockumentary \"Redfern Electrical\" is ready to set Sutherland alight."
+  },
+  {
+    "id": "83390ab0d5b9",
+    "title": "Rhys Nicholson - Here We All Are",
+    "venue": "The Pavilion Performing Arts Centre",
+    "venue_id": "the-pavilion-performing-arts-centre",
+    "suburb": "Sutherland",
+    "genre": "comedy",
+    "status": "active",
+    "start_date": "2027-04-30",
+    "end_date": "2027-04-30",
+    "booking_url": "https://thepavilionarts.au/",
+    "price_from": null,
+    "free_event": false,
+    "source": "venue-feed",
+    "snippet": "Listen, I've made some poorly thought through investments with some very dangerous people, and if this tour doesn't sell well, something quite bad is going to happen to me and my family."
+  },
+  {
     "id": "91be5fc30d9c",
     "title": "Pinchgut Opera's Egisto",
     "venue": "Roslyn Packer Theatre",
@@ -766,6 +814,38 @@
     "free_event": false,
     "source": "venue-feed",
     "snippet": "This stand up comedy show is about how every glass is half-full but you’re just not thirsty."
+  },
+  {
+    "id": "3aebb3991094",
+    "title": "Daniel Muggleton - The Price is White",
+    "venue": "The Pavilion Performing Arts Centre",
+    "venue_id": "the-pavilion-performing-arts-centre",
+    "suburb": "Sutherland",
+    "genre": "comedy",
+    "status": "active",
+    "start_date": "2027-04-23",
+    "end_date": "2027-04-23",
+    "booking_url": "https://thepavilionarts.au/",
+    "price_from": null,
+    "free_event": false,
+    "source": "venue-feed",
+    "snippet": "Daniel Muggleton has become one of Australia’s most in-demand comedians without media attention of any kind. He’s not appeared on Taskmaster, Guy Montgomery’s Spelling Bee or Have You Been Paying Attention? But has spent 2026 selling-out shows around the country anyway."
+  },
+  {
+    "id": "96258500319c",
+    "title": "Joel Creasey - Is It Me?",
+    "venue": "The Pavilion Performing Arts Centre",
+    "venue_id": "the-pavilion-performing-arts-centre",
+    "suburb": "Sutherland",
+    "genre": "comedy",
+    "status": "active",
+    "start_date": "2027-04-23",
+    "end_date": "2027-04-23",
+    "booking_url": "https://thepavilionarts.au/",
+    "price_from": null,
+    "free_event": false,
+    "source": "venue-feed",
+    "snippet": "It was a Thursday evening, 20 years ago, at a pub in North Perth, when Joel Creasey first tried his hand at stand-up comedy. Two decades, countless gigs and an alarming amount of beauty procedures later, Joel has been a professional comedian for well over half his life."
   },
   {
     "id": "a84c320ad255",
@@ -1712,6 +1792,22 @@
     "snippet": "Sydney Festival returns to Sutherland with a solo theatrical experience that interrogates Australian masculinity with brutal honesty and unexpected grace."
   },
   {
+    "id": "e29f1a9a6013",
+    "title": "The Last Five Years",
+    "venue": "Foundry Theatre",
+    "venue_id": "foundry-theatre",
+    "suburb": "Pyrmont",
+    "genre": "play",
+    "status": "active",
+    "start_date": "2027-01-14",
+    "end_date": "2027-02-06",
+    "booking_url": "https://www.todaytix.com/sydney/shows/48708-the-last-five-years-foundry",
+    "price_from": null,
+    "free_event": false,
+    "source": "todaytix",
+    "snippet": ""
+  },
+  {
     "id": "8f98171ea8fc",
     "title": "The Magic Flute",
     "venue": "Sydney Opera House",
@@ -2170,7 +2266,7 @@
     "start_date": "2026-12-10",
     "end_date": "2026-12-12",
     "booking_url": "https://riversideparramatta.com.au/whats-on/a-very-cabaret-christmas/",
-    "price_from": null,
+    "price_from": 34.25,
     "free_event": false,
     "source": "venue-feed",
     "snippet": ""
@@ -2368,6 +2464,22 @@
     "snippet": ""
   },
   {
+    "id": "ad54cc8004e4",
+    "title": "Ruins / أطلال",
+    "venue": "Riverside Theatres",
+    "venue_id": "riverside-theatres",
+    "suburb": "Parramatta",
+    "genre": "play",
+    "status": "active",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-05",
+    "booking_url": "https://riversideparramatta.com.au/whats-on/ruins/",
+    "price_from": 38.75,
+    "free_event": false,
+    "source": "venue-feed",
+    "snippet": ""
+  },
+  {
     "id": "40f3468cd695",
     "title": "Reflection",
     "venue": "Riverside Theatres",
@@ -2414,22 +2526,6 @@
     "free_event": false,
     "source": "venue-feed",
     "snippet": "A sharp, big-hearted Christmas rom-com about friendship, ambition, unfortunate timing and the strange hope that people might yet become their best selves."
-  },
-  {
-    "id": "ad54cc8004e4",
-    "title": "Ruins / أطلال",
-    "venue": "Riverside Theatres",
-    "venue_id": "riverside-theatres",
-    "suburb": "Parramatta",
-    "genre": "play",
-    "status": "active",
-    "start_date": "2026-12-04",
-    "end_date": "2026-12-05",
-    "booking_url": "https://riversideparramatta.com.au/whats-on/ruins/",
-    "price_from": 38.75,
-    "free_event": false,
-    "source": "venue-feed",
-    "snippet": ""
   },
   {
     "id": "724c6bb50d10",

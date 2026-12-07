@@ -497,6 +497,133 @@ class TestMerge(unittest.TestCase):
         self.assertEqual(merge_production(existing, {"suburb": "Sydney"}, today=TODAY)["suburb"], "Surry Hills")
 
 
+class TestListingAccuracy(unittest.TestCase):
+    """The same show listed twice must become one record; a show that
+    genuinely plays two venues must stay two. Cases from the Dec 2026 data."""
+
+    def setUp(self):
+        import dedup
+        self.dedup = dedup
+        self._saved = dedup._overrides_cache
+        dedup._overrides_cache = {"same": [], "different": [], "venue": {}}
+
+    def tearDown(self):
+        self.dedup._overrides_cache = self._saved
+
+    def rec(self, pid, title, venue_id, start, end, source="cityofsydney", fetched="2026-09-01", **kw):
+        r = {"id": pid, "title": title, "status": "active", "venue_id": venue_id,
+             "venue": venue_id, "start_date": start, "end_date": end,
+             "source": source, "fetched_at": fetched}
+        r.update(kw)
+        return r
+
+    def consolidate_pair(self, a, b):
+        state = fresh_state()
+        state["productions"] = {a["id"]: a, b["id"]: b}
+        consolidate(state, TODAY)
+        return state["productions"]
+
+    def test_descriptive_subtitle_same_venue_same_dates_is_one_show(self):
+        prods = self.consolidate_pair(
+            self.rec("a", "Infinite Scroll", "old-fitz-theatre", "2026-12-08", "2026-12-13"),
+            self.rec("b", "Infinite Scroll - A Late Night Sketch Comedy Show", "old-fitz-theatre",
+                     "2026-12-08", "2026-12-13", source="venue-feed", fetched="2026-09-02"))
+        self.assertEqual(len(prods), 1)
+
+    def test_bracketed_translation_is_one_show(self):
+        prods = self.consolidate_pair(
+            self.rec("a", "The Coconut Children (\u0110\u1ee9a Tr\u1ebb Tr\u00e1i D\u1eeba)",
+                     "belvoir-st-theatre", "2026-11-21", "2026-12-23", source="todaytix"),
+            self.rec("b", "The Coconut Children", "belvoir-st-theatre", "2026-12-08", "2026-12-20",
+                     fetched="2026-09-02"))
+        self.assertEqual(len(prods), 1)
+        only = list(prods.values())[0]
+        # Belvoir's own dates (via TodayTix) beat City of Sydney's stale ones.
+        self.assertEqual((only["start_date"], only["end_date"]), ("2026-11-21", "2026-12-23"))
+
+    def test_the_runs_own_year_in_the_title_is_not_a_different_show(self):
+        prods = self.consolidate_pair(
+            self.rec("a", "RAW Comedy", "riverside-theatres", "2027-02-05", "2027-02-05"),
+            self.rec("b", "RAW Comedy 2027", "riverside-theatres", "2027-02-05", "2027-02-05",
+                     fetched="2026-09-02"))
+        self.assertEqual(len(prods), 1)
+
+    def test_next_years_season_stays_separate(self):
+        prods = self.consolidate_pair(
+            self.rec("a", "Comedy Festival Roadshow", "riverside-theatres", "2026-06-03", "2026-06-03"),
+            self.rec("b", "Comedy Festival Roadshow 2027", "riverside-theatres", "2027-06-03",
+                     "2027-06-03", fetched="2026-09-02"))
+        self.assertEqual(len(prods), 2)
+
+    def test_a_session_subtitle_stays_separate(self):
+        prods = self.consolidate_pair(
+            self.rec("a", "Bluey's Big Play", "riverside-theatres", "2026-12-01", "2026-12-10"),
+            self.rec("b", "Bluey's Big Play: Relaxed Performance", "riverside-theatres",
+                     "2026-12-05", "2026-12-05", fetched="2026-09-02"))
+        self.assertEqual(len(prods), 2)
+
+    def test_subtitle_rule_needs_the_same_venue(self):
+        prods = self.consolidate_pair(
+            self.rec("a", "Goat Yarns", "riverside-theatres", "2027-02-03", "2027-02-04"),
+            self.rec("b", "Goat Yarns: A Lunar New Year Festival", "belvoir-st-theatre",
+                     "2027-02-03", "2027-02-04", fetched="2026-09-02"))
+        self.assertEqual(len(prods), 2)
+
+    def test_a_less_authoritative_source_does_not_overwrite_dates(self):
+        held = {"id": "x", "title": "V", "status": "active", "source": "todaytix",
+                "start_date": "2026-11-21", "end_date": "2026-12-23"}
+        merge_production(held, {"source": "cityofsydney", "start_date": "2026-12-08",
+                                "end_date": "2026-12-20"}, today=TODAY)
+        self.assertEqual(held["end_date"], "2026-12-23")
+        merge_production(held, {"source": "venue-feed", "start_date": "2026-11-21",
+                                "end_date": "2027-01-10"}, today=TODAY)
+        self.assertEqual(held["end_date"], "2027-01-10", "the venue's own feed wins")
+        self.assertEqual(held["dates_source"], "venue-feed")
+
+    def test_venue_suffix_is_dropped_from_the_title(self):
+        state = fresh_state()
+        deduplicate(item("Peter Allen: Not The Boy Next Door at Hayes Theatre Co",
+                         venue="Hayes Theatre", venue_id="hayes-theatre", source="todaytix",
+                         start_date="2027-01-13", end_date="2027-02-06"), state, today=TODAY)
+        deduplicate(item("Peter Allen: Not The Boy Next Door", venue="Riverside Theatres",
+                         venue_id="riverside-theatres", source="venue-feed",
+                         start_date="2027-02-10", end_date="2027-02-14"), state, today=TODAY)
+        prods = state["productions"]
+        self.assertEqual(len(prods), 2, "a tour: two venues, two engagements")
+        self.assertEqual({p["title"] for p in prods.values()}, {"Peter Allen: Not The Boy Next Door"})
+
+    def test_at_a_venue_that_is_not_its_own_is_kept(self):
+        state = fresh_state()
+        deduplicate(item("Cabaret Dinner Show at the Honeycomb Club", venue="level 1/33 Darlinghurst Rd",
+                         start_date="2026-12-11", end_date="2027-01-30"), state, today=TODAY)
+        self.assertEqual(list(state["productions"].values())[0]["title"],
+                         "Cabaret Dinner Show at the Honeycomb Club")
+
+    def test_adjudicated_venue_folds_a_stale_listing_into_the_real_run(self):
+        self.dedup._overrides_cache["venue"] = {
+            canonical_key("Wake in Fright"): {"venue_id": "carriageworks"}}
+        state = fresh_state()
+        deduplicate(item("Wake In Fright", venue="Bay 20 | Carriageworks", venue_id="carriageworks",
+                         source="todaytix", start_date="2026-12-02", end_date="2026-12-19"),
+                    state, today=TODAY)
+        deduplicate(item("Wake in Fright", venue="Belvoir St Theatre", venue_id="belvoir-st-theatre",
+                         start_date="2026-12-07", end_date="2026-12-19"), state, today=TODAY)
+        prods = list(state["productions"].values())
+        self.assertEqual(len(prods), 1)
+        self.assertEqual(prods[0]["venue_id"], "carriageworks")
+        self.assertEqual(prods[0]["start_date"], "2026-12-02")
+
+    def test_a_genuine_tour_keeps_both_engagements(self):
+        state = fresh_state()
+        deduplicate(item("The Lark", venue="Upstairs Theatre | Belvoir St Theatre",
+                         venue_id="belvoir-st-theatre", source="todaytix",
+                         start_date="2027-02-10", end_date="2027-03-07"), state, today=TODAY)
+        deduplicate(item("The Lark", venue="The Pavilion Performing Arts Centre",
+                         venue_id="the-pavilion-performing-arts-centre", source="venue-feed",
+                         start_date="2027-08-11", end_date="2027-08-11"), state, today=TODAY)
+        self.assertEqual(len(state["productions"]), 2)
+
+
 class TestSweep(unittest.TestCase):
     def test_closes_finished_and_reports_closing_today(self):
         state = fresh_state()

@@ -94,6 +94,8 @@ def reindex(state, today=None):
     # undoing the split that deduplicate() had just made.
     groups = {}
     for prod in productions.values():
+        apply_venue_override(prod)
+        tidy_title(prod)
         base_key = canonical_key(prod.get("title", ""))
         root = venue_root(prod.get("venue_id"))
         groups.setdefault((base_key, root), []).append(prod)
@@ -148,10 +150,11 @@ _overrides_cache = None
 
 
 def load_overrides():
-    """{"same": [[keyA, keyB], ...], "different": [[keyA, keyB], ...]}"""
+    """{"same": [[keyA, keyB], ...], "different": [[keyA, keyB], ...],
+        "venue": {key: {"venue_id": ..., "why": ...}}}"""
     global _overrides_cache
     if _overrides_cache is None:
-        data = {"same": [], "different": []}
+        data = {"same": [], "different": [], "venue": {}}
         if os.path.exists(OVERRIDES_FILE):
             try:
                 with open(OVERRIDES_FILE, encoding="utf-8") as f:
@@ -159,6 +162,8 @@ def load_overrides():
                 for verdict in ("same", "different"):
                     data[verdict] = [tuple(sorted(pair)) for pair in loaded.get(verdict, [])
                                      if isinstance(pair, (list, tuple)) and len(pair) == 2]
+                data["venue"] = {k: v for k, v in (loaded.get("venue") or {}).items()
+                                 if isinstance(v, dict) and v.get("venue_id")}
             except Exception as e:
                 print(f"  [dedup] Could not read {OVERRIDES_FILE}: {e}")
         _overrides_cache = data
@@ -174,6 +179,63 @@ def override_verdict(key_a, key_b):
     if pair in ov["same"]:
         return "same"
     return None
+
+
+_theatre_cache = None
+
+
+def _theatre(venue_id):
+    global _theatre_cache
+    if _theatre_cache is None:
+        _theatre_cache = {}
+        if os.path.exists(THEATRES_FILE):
+            try:
+                with open(THEATRES_FILE, encoding="utf-8") as f:
+                    _theatre_cache = {t["id"]: t for t in json.load(f) if t.get("id")}
+            except Exception:
+                pass
+    return _theatre_cache.get(venue_id or "", {})
+
+
+def apply_venue_override(rec):
+    """Put a listing at the venue an adjudicator confirmed for its title.
+
+    For a source that names the wrong venue -- City of Sydney still lists
+    Griffin's Wake in Fright at Belvoir, where it was first programmed,
+    though it plays Carriageworks. Without this the stale listing becomes
+    a second "engagement" at a venue the show never plays.
+    """
+    fix = (load_overrides().get("venue") or {}).get(canonical_key(rec.get("title", "")))
+    if not fix or venue_root(rec.get("venue_id")) == venue_root(fix["venue_id"]):
+        return rec
+    t = _theatre(fix["venue_id"])
+    rec["venue_id"] = fix["venue_id"]
+    rec["venue"] = t.get("name") or fix["venue_id"]
+    if t.get("suburb"):
+        rec["suburb"] = t["suburb"]
+    return rec
+
+
+_AT_VENUE = re.compile(r"^(?P<title>.*\S)\s+at\s+(?:the\s+)?(?P<venue>[^:|]+)$", re.I)
+
+
+def tidy_title(rec):
+    """Drop a trailing 'at <its own venue>' that some sources add.
+
+    TodayTix titles the Hayes run "Peter Allen: Not The Boy Next Door at
+    Hayes Theatre Co"; the venue is already shown, and the suffix kept the
+    title from matching the same show elsewhere. Only removed when the words
+    after "at" name the record's own venue, so "Cabaret Dinner Show at the
+    Honeycomb Club" (venue: an address) is left alone.
+    """
+    m = _AT_VENUE.match(rec.get("title") or "")
+    if not m or len(m.group("title")) < 3:
+        return rec
+    suffix_words = _venue_words({"venue": m.group("venue")})
+    venue_words = _venue_words(rec) | _venue_words({"venue": _theatre(rec.get("venue_id")).get("name", "")})
+    if suffix_words and suffix_words <= venue_words:
+        rec["title"] = m.group("title").strip()
+    return rec
 
 
 def record_sighting(prod, item):
@@ -230,9 +292,12 @@ EDITION_WORDS = {"junior", "senior", "matinee", "encore", "relaxed", "auslan",
                  "part", "chapter", "volume", "edition", "kids", "adult", "adults"}
 
 
-def discriminating_difference(title_a, title_b):
-    """Do the words that differ mark these out as separate events?"""
-    ta, tb = title_tokens(title_a), title_tokens(title_b)
+def discriminating_difference(title_a, title_b, ignore=()):
+    """Do the words that differ mark these out as separate events?
+
+    `ignore` drops tokens such as the run's own year before comparing.
+    """
+    ta, tb = title_tokens(title_a) - set(ignore), title_tokens(title_b) - set(ignore)
     only_a, only_b = ta - tb, tb - ta
     if not (only_a and only_b):
         # One title is the other plus extra words. Usually a company prefix
@@ -349,17 +414,71 @@ def same_engagement(a, b):
         return False
     return bool(wa & wb)     # share a distinctive venue word -> one run
 
+# A subtitle that marks a different session rather than a description:
+# "Bluey's Big Play: Relaxed Performance" is its own listing.
+SESSION_WORDS = WEEKDAYS | {"junior", "senior", "relaxed", "auslan", "matinee",
+                            "encore", "preview", "kids", "part", "chapter",
+                            "volume", "edition", "returns", "return", "revival"}
+_SUBTITLE = re.compile(r"\s*(?:\s[-\u2013\u2014:|]\s*|:\s*|\()")
+
+
+def run_years(*prods):
+    """Years the runs touch, when they overlap: 'RAW Comedy 2027' listed
+    against 'RAW Comedy' on the same dates is one show. Runs that do not
+    overlap get no such allowance -- the 2026 and 2027 Comedy Festival
+    Roadshows are separate seasons, and the year is what says so."""
+    if len(prods) == 2 and not dates_overlap(*prods):
+        return set()
+    years = set()
+    for p in prods:
+        for f in ("start_date", "end_date"):
+            v = (p.get(f) or "")[:4]
+            if v.isdigit():
+                years.add(v)
+    return years
+
+
+def main_title(title):
+    """'Infinite Scroll - A Late Night Sketch Comedy Show' -> 'Infinite Scroll'."""
+    t = strip_attribution(title or "")
+    return _SUBTITLE.split(t, maxsplit=1)[0].strip() or t
+
+
+def subtitle_only_difference(a, b):
+    """One listing is the other with a descriptive subtitle (or year) added.
+
+    Only trusted where both records name the same matched venue and their
+    runs overlap -- the subtitle drags title similarity down, but venue and
+    dates are the stronger evidence. A subtitle naming a different session
+    (a weekday, 'Relaxed', 'Junior', a number) still keeps them apart.
+    """
+    years = run_years(a, b)
+    ta = title_tokens(main_title(a.get("title", ""))) - years
+    tb = title_tokens(main_title(b.get("title", ""))) - years
+    if len(ta) < MIN_TOKENS or ta != tb:
+        return False
+    extra = (title_tokens(a.get("title", "")) ^ title_tokens(b.get("title", ""))) - years
+    if extra & SESSION_WORDS or any(t.isdigit() for t in extra):
+        return False
+    ra, rb = venue_root(a.get("venue_id")), venue_root(b.get("venue_id"))
+    return bool(ra and ra == rb and dates_overlap(a, b))
+
+
 def is_same_production(a, b):
     """Corroborated match. Returns (bool, reason)."""
-    ta, tb = title_tokens(a.get("title", "")), title_tokens(b.get("title", ""))
+    if subtitle_only_difference(a, b):
+        return True, "same title apart from a subtitle + same venue + overlapping dates"
+    years = run_years(a, b)
+    ta = title_tokens(a.get("title", "")) - years
+    tb = title_tokens(b.get("title", "")) - years
     if len(ta) < MIN_TOKENS or len(tb) < MIN_TOKENS:
         return False, "title too short to match loosely"
 
-    sim = title_similarity(a.get("title", ""), b.get("title", ""))
+    sim = len(ta & tb) / len(ta | tb)
     if sim < WEAK_TITLE:
         return False, f"titles too different ({sim:.2f})"
 
-    if discriminating_difference(a.get("title", ""), b.get("title", "")):
+    if discriminating_difference(a.get("title", ""), b.get("title", ""), ignore=years):
         return False, "titles differ by a word that marks a separate event"
 
     venue = same_venue(a, b)
@@ -410,6 +529,8 @@ def deduplicate(item, state, today=None):
     if not title:
         return "skip", None
 
+    apply_venue_override(item)
+    title = tidy_title(item)["title"]
     key = canonical_key(title)
     dedup_index = state.setdefault("__dedup_index__", {})
     productions = state.setdefault("productions", {})
@@ -502,7 +623,22 @@ def merge_production(existing, new, today=None):
     # Refresh-if-present: a source that re-lists a show is the authority on
     # when it now runs. The old fill-if-empty behaviour meant an extended or
     # rescheduled run was silently ignored forever.
-    for field in ["start_date", "end_date", "fetched_at", "categories"]:
+    #
+    # But only from a source at least as authoritative as the one the dates
+    # came from. City of Sydney keeps stale dates (The Coconut Children:
+    # 8-20 Dec against Belvoir's own 21 Nov - 23 Dec), and letting whichever
+    # source ran last win made the dates flip daily.
+    held = existing.get("dates_source", existing.get("source", ""))
+    if SOURCE_RANK.get(new.get("source"), 0) >= SOURCE_RANK.get(held, 0):
+        changed = False
+        for field in ["start_date", "end_date"]:
+            if new.get(field) and new[field] != existing.get(field):
+                existing[field] = new[field]
+                changed = True
+        if changed or not existing.get("dates_source"):
+            if new.get("start_date"):
+                existing["dates_source"] = new.get("source", "")
+    for field in ["fetched_at", "categories"]:
         if new.get(field) and new[field] != existing.get(field):
             existing[field] = new[field]
 

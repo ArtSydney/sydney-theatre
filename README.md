@@ -46,10 +46,17 @@ runs in three stages, each more cautious than the last:
    alone are never enough; plenty of unrelated shows run the same fortnight.
    Containment is never used: *The Man* is inside *The Choir of Man*.
    A word that marks a separate event (a weekday, a number, "junior") blocks
-   the merge outright.
+   the merge outright — except the run's own year when the runs overlap
+   (*RAW Comedy 2027* is *RAW Comedy*; the 2026 and 2027 seasons stay apart).
+   A listing that only adds a descriptive subtitle (*Infinite Scroll – A Late
+   Night Sketch Comedy Show*, *The Coconut Children (Đứa Trẻ Trái Dừa)*)
+   merges when both name the same matched venue and the dates overlap.
 3. **Adjudication** — `dedup-overrides.json` pins pairs as `same` or
    `different` and always beats the rules. Pairs the rules decline to call are
-   written to `dedup-candidates.json` as a work queue.
+   written to `dedup-candidates.json` as a work queue. Its `venue` section
+   pins a title to the venue it actually plays, for a source that still lists
+   the wrong one (City of Sydney kept Griffin's *Wake in Fright* at Belvoir
+   after it moved to Carriageworks); record a source for each entry.
 
    That queue is worked by `tools/adjudicate_dedup.py` in the ArtsReviewer
    repo, which asks a local model about each pair and records only confident
@@ -60,6 +67,11 @@ runs in three stages, each more cautious than the last:
 
 Venue rooms resolve to their building via `parent` in `theatres.json`, so the
 Drama Theatre and the Opera House compare equal.
+
+A show that genuinely tours keeps one record per engagement (*The Lark* at
+Belvoir and at the Pavilion). Within one engagement, dates come from the most
+authoritative source that lists it (venue feed, then TodayTix, then City of
+Sydney), never simply the one fetched last.
 
 A touring production keeps its title from venue to venue, so every merge path
 also checks it is the same *engagement*: Bell Shakespeare's *Macbeth* plays the

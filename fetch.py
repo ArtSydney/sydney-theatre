@@ -3,7 +3,7 @@
 
 Sources:
   1. TodayTix  - JSON-LD structured data (commercial shows)
-  2. City of Sydney What's On - Algolia JSON embedded in page (indie + fringe + major)
+  2. City of Sydney What's On - its eventsearch JSON API (indie + fringe + major)
 """
 
 import json
@@ -13,11 +13,15 @@ import html
 import requests
 
 from filters import not_a_production
-from localdate import sydney_today, utc_now_iso
+from datetime import datetime, timezone
+
+from localdate import SYDNEY, sydney_today, utc_now_iso
 
 THEATRES_FILE = "theatres.json"
 TODAYTIX_URL = "https://www.todaytix.com/sydney/category/all-shows"
-CITYOFSYDNEY_URL = "https://whatson.cityofsydney.nsw.gov.au/?categories=theatre-dance-and-film"
+COS_API_URL = "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/eventsearch"
+COS_THEATRE_CATEGORY = "Theatre, performances & musicals"   # display name, not slug
+COS_PAGE_SIZE = 100
 USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36"
 
 _theatres_cache = None
@@ -217,29 +221,45 @@ COS_TAG_GENRE_MAP = {
 
 
 def fetch_cityofsydney():
-    """Fetch theatre events from City of Sydney What's On via embedded Algolia JSON."""
+    """Fetch theatre events from City of Sydney What's On's own search API.
+
+    The site moved to a client-rendered front end in late Oct 2026: the page
+    HTML no longer embeds the Algolia results this used to scrape, so the
+    source silently returned 0. The JSON API the new front end calls is the
+    same data, structured, and needs no HTML parsing at all.
+    """
     print("  [cityofsydney] Fetching...")
+    events, page = [], 1
     try:
-        resp = requests.get(
-            CITYOFSYDNEY_URL,
-            headers={"User-Agent": USER_AGENT},
-            timeout=30
-        )
-        resp.raise_for_status()
-        page = resp.text
+        while True:
+            resp = requests.get(
+                COS_API_URL,
+                params={"category": COS_THEATRE_CATEGORY,
+                        "resultsPerPage": COS_PAGE_SIZE, "pageNo": page},
+                headers={"User-Agent": USER_AGENT},
+                timeout=30,
+            )
+            resp.raise_for_status()
+            body = resp.json()
+            batch = body.get("events") or []
+            events.extend(batch)
+            total = int(body.get("totalResults") or 0)
+            if not batch or len(events) >= total or page >= 10:
+                break
+            page += 1
     except Exception as e:
         print(f"  [cityofsydney] Failed to fetch: {e}")
-        return []
+        if not events:
+            return []
 
-    hits = extract_algolia_hits(page)
-    if not hits:
-        print("  [cityofsydney] No Algolia hits found in page")
+    if not events:
+        print("  [cityofsydney] API returned no events")
         return []
 
     results = []
     skipped = 0
-    for hit in hits:
-        prod = parse_cos_event(hit)
+    for ev in events:
+        prod = parse_cos_event(cos_api_to_hit(ev))
         if prod:
             results.append(prod)
         else:
@@ -249,101 +269,49 @@ def fetch_cityofsydney():
     return results
 
 
-def extract_algolia_hits(page_html):
-    """Extract the Algolia hits array from the page HTML.
-    The page may contain multiple "hits":[] blocks (carousels, etc).
-    We find all of them and return the largest one (the main results).
-    """
-    marker = '"hits":'
-    best_hits = []
-    best_expected = 0
-    search_from = 0
-
-    while True:
-        pos = page_html.find(marker, search_from)
-        if pos == -1:
-            break
-
-        bracket_start = page_html.find("[", pos + len(marker))
-        if bracket_start == -1:
-            break
-
-        # Bracket-count to find the matching close (handles nested arrays)
-        end = _find_matching_bracket(page_html, bracket_start)
-        if end == -1:
-            search_from = bracket_start + 1
-            continue
-
-        array_json = page_html[bracket_start:end + 1]
-        search_from = end + 1
-
-        try:
-            hits = json.loads(array_json)
-        except json.JSONDecodeError:
-            continue
-
-        if not isinstance(hits, list):
-            continue
-
-        # Grab nbHits if present nearby
-        nb_match = re.search(r'"nbHits"\s*:\s*(\d+)', page_html[end:end + 50])
-        expected = int(nb_match.group(1)) if nb_match else len(hits)
-
-        print(f"  [cityofsydney] Found hits block: {len(hits)} items (nbHits={expected})")
-
-        if len(hits) > len(best_hits):
-            best_hits = hits
-            best_expected = expected
-
-    if best_hits:
-        print(f"  [cityofsydney] Using largest block: {len(best_hits)} hits (expected {best_expected})")
-        return best_hits
-
-    return _extract_hits_fallback(page_html)
+# The API's categories, translated to the tags parse_cos_event filters and
+# classifies on. Its old Algolia hits carried free-form tags; the new API has
+# only these fixed categories, so this is the whole vocabulary.
+COS_CATEGORY_TAGS = {
+    "theatre-performances-and-musicals": "theatre",
+    "comedy": "comedy",
+    "children-and-family": "family",
+    "courses-and-workshops": "workshop",
+    "tours-and-experiences": "tour",
+    "markets-and-shopping": "market",
+    "talks-and-meetups": "talk",
+    "books-and-film": "film",
+    "art-and-exhibitions": "exhibition",
+}
 
 
-def _find_matching_bracket(text, start):
-    """Find the index of the ] that matches the [ at position start."""
-    depth = 0
-    in_string = False
-    escape_next = False
-    limit = min(start + 5_000_000, len(text))
-    for i in range(start, limit):
-        ch = text[i]
-        if escape_next:
-            escape_next = False
-            continue
-        if ch == "\\":
-            escape_next = True
-            continue
-        if ch == '"':
-            in_string = not in_string
-            continue
-        if in_string:
-            continue
-        if ch == "[":
-            depth += 1
-        elif ch == "]":
-            depth -= 1
-            if depth == 0:
-                return i
-    return -1
+def _cos_local_day(stamp):
+    """'2026-12-06T23:00:00.0000000Z' -> '2026-12-07' (Sydney date)."""
+    try:
+        dt = datetime.fromisoformat(stamp[:19]).replace(tzinfo=timezone.utc)
+        return dt.astimezone(SYDNEY).date().isoformat()
+    except (TypeError, ValueError):
+        return ""
 
 
-def _extract_hits_fallback(page_html):
-    """Fallback: extract individual event JSON objects by objectID pattern."""
-    hits = []
-    pattern = r'\{"slug":"[^"]+","name":"[^"]+".*?"objectID":"[^"]+"[^}]*\}'
-    matches = re.finditer(pattern, page_html)
-    for m in matches:
-        try:
-            obj = json.loads(m.group())
-            if obj.get("objectID") and obj.get("name"):
-                hits.append(obj)
-        except json.JSONDecodeError:
-            continue
-    print(f"  [cityofsydney] Fallback extracted {len(hits)} hits")
-    return hits
+def cos_api_to_hit(ev):
+    """Reshape one eventsearch API event into the old Algolia hit shape."""
+    loc = ev.get("location") or {}
+    cat_slugs = [c.get("slug", "") for c in (ev.get("categories") or [])]
+    days = [d for d in (ev.get("dateDays") or []) if d]
+    days += [_cos_local_day(d) for d in (ev.get("dates") or []) + (ev.get("dateEnds") or [])]
+    return {
+        "name": ev.get("name") or "",
+        "slug": ev.get("slug") or "",
+        "strapline": ev.get("strapline") or "",
+        "dates": sorted({d for d in days if d}),
+        "venues": [loc["venueSlug"]] if loc.get("venueSlug") else [],
+        "venueName": loc.get("venueName") or "",
+        "tags": [COS_CATEGORY_TAGS[c] for c in cat_slugs if c in COS_CATEGORY_TAGS],
+        "categories": cat_slugs,
+        "suburbName": loc.get("suburbName") or "",
+        "freeEvent": "true" if ev.get("isFree") else "false",
+    }
 
 
 def parse_cos_event(hit):

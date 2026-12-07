@@ -13,7 +13,8 @@ from dedup import (canonical_key, consolidate, dedup_candidates, deduplicate,
                    discriminating_difference, is_same_production, merge_production,
                    normalize, record_sighting, reindex, strip_attribution,
                    same_engagement, title_similarity, venue_root)
-from fetch import extract_season_rows, parse_riverside_dates, parse_spektrix_event
+from fetch import (cos_api_to_hit, extract_season_rows, parse_cos_event,
+                   parse_riverside_dates, parse_spektrix_event)
 from filters import not_a_production
 from main import STALE_AFTER_DAYS, cleanup_state, send_notifications, sweep_deadlines
 
@@ -762,6 +763,40 @@ class TestClassify(unittest.TestCase):
 
     def test_existing_genre_is_kept(self):
         self.assertEqual(classify_production({"title": "Whatever", "genre": "cabaret"}), "cabaret")
+
+
+class TestCityOfSydneyApi(unittest.TestCase):
+    """The eventsearch API's shape, as served since the Oct 2026 redesign."""
+
+    EVENT = {
+        "name": "Wake in Fright", "slug": "wake-in-fright", "strapline": "A new adaptation",
+        "categories": [{"name": "Theatre, performances & musicals",
+                        "slug": "theatre-performances-and-musicals"}],
+        "location": {"venueSlug": "belvoir-street-theatre", "venueName": "Belvoir St Theatre",
+                     "suburbName": "Surry Hills"},
+        # UTC: 23:00 on the 6th is the 7th in Sydney; the run ends on the 19th
+        "dates": ["2026-12-06T23:00:00.0000000Z"],
+        "dateEnds": ["2026-12-19T11:00:00.0000000Z"],
+        "dateDays": ["2026-12-07"],
+        "isFree": False,
+    }
+
+    def test_dates_are_sydney_days_spanning_the_run(self):
+        hit = cos_api_to_hit(self.EVENT)
+        self.assertEqual(hit["dates"][0], "2026-12-07")
+        self.assertEqual(hit["dates"][-1], "2026-12-19")
+
+    def test_parses_into_a_production(self):
+        prod = parse_cos_event(cos_api_to_hit(self.EVENT))
+        self.assertEqual(prod["title"], "Wake in Fright")
+        self.assertEqual((prod["start_date"], prod["end_date"]), ("2026-12-07", "2026-12-19"))
+        self.assertEqual(prod["venue"], "Belvoir St Theatre")
+        self.assertEqual(prod["genre"], "play")
+
+    def test_a_workshop_category_is_not_a_production(self):
+        ev = dict(self.EVENT, categories=[{"slug": "theatre-performances-and-musicals"},
+                                          {"slug": "courses-and-workshops"}])
+        self.assertIsNone(parse_cos_event(cos_api_to_hit(ev)))
 
 
 if __name__ == "__main__":

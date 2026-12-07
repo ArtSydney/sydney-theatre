@@ -20,6 +20,10 @@ JUNK_CATEGORIES = {
     "talks-courses-and-workshops",
     "exhibitions",
     "sport-and-fitness",
+    # City of Sydney's category slugs since its Oct 2026 redesign
+    "courses-and-workshops",
+    "talks-and-meetups",
+    "art-and-exhibitions",
 }
 
 # Each pattern means "not a production" on its own.

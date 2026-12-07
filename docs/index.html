@@ -4,23 +4,29 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="theme-color" content="#1a1a1a">
-<title>Sydney Theatre</title>
+<meta name="theme-color" content="#F5F3EE">
+<title>Theatre · ArtSydney</title>
+<meta name="description" content="What's on stage in Sydney tonight and this season: plays, musicals, opera, dance and comedy.">
+<script src="/art-openings-syd/shared/theme.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/art-openings-syd/shared/artsydney.css">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+/* Colours come from the ArtSydney shared kit (/art-openings-syd/shared/),
+   so the scheme a visitor picks there applies here too. The old names stay
+   as aliases; they are set on body because --accent is set there. */
+:root{--gold:#8A5A00;--coral:#B4361C}
+:root[data-theme="night"],:root[data-theme="harbour"]{--gold:#E9C46A;--coral:#F4927A}
+body{
+  --teal:var(--accent);
+  --card:var(--surface);
+  --text:var(--ink);
+  --text-dim:var(--muted);
+  --line-soft:var(--line);
+}
 :root{
-  --teal:#249D8F;
-  --gold:#E9C46A;
-  --coral:#E76F51;
-  --cream:#FDF0D5;
-  --bg:#111;
-  --surface:#1a1a1a;
-  --card:#222;
-  --text:#f0ece4;
-  --text-dim:#9a9590;
   --radius:14px;
   --nav-h:64px;
   --safe-b:env(safe-area-inset-bottom, 0px);
@@ -28,29 +34,19 @@
 html,body{
   height:100%;
   background:var(--bg);
-  color:var(--text);
+  color:var(--ink);
   font-family:'Inter',sans-serif;
   font-size:15px;
   line-height:1.5;
   -webkit-font-smoothing:antialiased;
   overflow:hidden;
 }
+body{display:flex;flex-direction:column}
 h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600}
 
 /* App shell */
-.app{display:flex;flex-direction:column;height:100%;position:relative}
-.header{
-  padding:12px 16px 8px;
-  background:var(--bg);
-  position:sticky;top:0;z-index:20;
-}
-.header h1{
-  font-size:20px;letter-spacing:-0.5px;
-  background:linear-gradient(135deg,var(--teal),var(--gold));
-  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
-  background-clip:text;
-}
-.header .subtitle{font-size:11px;color:var(--text-dim);margin-top:1px;letter-spacing:0.5px;text-transform:uppercase}
+.as-header{flex:0 0 auto}
+.app{display:flex;flex-direction:column;flex:1;min-height:0;width:100%;position:relative}
 
 /* Filter block -----------------------------------------------------------
    Was a single horizontally-scrolling strip: 758px of chips in a 343px
@@ -66,7 +62,7 @@ h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600}
 }
 .filters::after{
   content:'';position:absolute;left:0;right:0;bottom:0;height:1px;
-  background:rgba(255,255,255,0.06);
+  background:var(--line);
 }
 
 /* Search + sheet trigger: one row, always fully visible */
@@ -81,7 +77,7 @@ h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600}
   width:100%;height:44px;
   padding:0 36px 0 36px;
   background:var(--card);color:var(--text);
-  border:1px solid rgba(255,255,255,0.08);border-radius:12px;
+  border:1px solid var(--line);border-radius:12px;
   font-family:'Inter',sans-serif;font-size:16px; /* 16px stops iOS zoom-on-focus */
   -webkit-appearance:none;appearance:none;
 }
@@ -100,7 +96,7 @@ h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600}
   flex-shrink:0;display:inline-flex;align-items:center;gap:6px;
   height:44px;padding:0 14px;border-radius:12px;
   background:var(--card);color:var(--text);
-  border:1px solid rgba(255,255,255,0.08);
+  border:1px solid var(--line);
   font-family:'Inter',sans-serif;font-size:14px;font-weight:600;
   cursor:pointer;-webkit-tap-highlight-color:transparent;
 }
@@ -108,7 +104,7 @@ h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600}
 .filter-btn.active{border-color:var(--teal);color:var(--teal)}
 .filter-btn .count{
   min-width:20px;height:20px;padding:0 6px;border-radius:10px;
-  background:var(--teal);color:#fff;font-size:11px;font-weight:700;
+  background:var(--teal);color:var(--on-accent);font-size:11px;font-weight:700;
   display:inline-flex;align-items:center;justify-content:center;
 }
 
@@ -125,7 +121,7 @@ h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600}
   -webkit-tap-highlight-color:transparent;
 }
 .filter-chip .n{font-size:11px;font-weight:600;opacity:0.65;font-variant-numeric:tabular-nums}
-.filter-chip.active{background:var(--teal);color:#fff;border-color:var(--teal)}
+.filter-chip.active{background:var(--teal);color:var(--on-accent);border-color:var(--teal)}
 .filter-chip.active .n{opacity:0.85}
 
 /* Content area */
@@ -140,7 +136,7 @@ h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600}
 
 /* Tonight hero */
 .tonight-hero{
-  background:linear-gradient(135deg,var(--teal) 0%,#1a6b62 100%);
+  background:var(--teal);color:var(--on-accent);
   border-radius:var(--radius);
   padding:16px 18px;margin-bottom:12px;
   position:relative;overflow:hidden;
@@ -148,18 +144,18 @@ h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600}
 .tonight-hero::after{
   content:'';position:absolute;top:-30%;right:-10%;
   width:140px;height:140px;border-radius:50%;
-  background:rgba(233,196,106,0.15);
+  background:var(--on-accent);opacity:.1;
 }
-.tonight-hero .date{font-size:12px;color:rgba(255,255,255,0.75);text-transform:uppercase;letter-spacing:1px}
+.tonight-hero .date{font-size:12px;opacity:.8;text-transform:uppercase;letter-spacing:1px}
 .tonight-hero .count-row{display:flex;align-items:baseline;gap:8px;margin-top:2px}
-.tonight-hero .count{font-family:'Space Grotesk',sans-serif;font-size:38px;font-weight:700;color:#fff;line-height:1.05}
-.tonight-hero .label{font-size:14px;color:rgba(255,255,255,0.85)}
+.tonight-hero .count{font-family:'Space Grotesk',sans-serif;font-size:38px;font-weight:700;line-height:1.05}
+.tonight-hero .label{font-size:14px;opacity:.9}
 
 /* Show cards */
 .show-card{
   background:var(--card);border-radius:var(--radius);
   padding:16px;margin-bottom:12px;
-  border-left:3px solid var(--teal);
+  border:1px solid var(--line);border-left:3px solid var(--teal);
   transition:transform .15s;
   cursor:pointer;
 }
@@ -171,14 +167,15 @@ h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600}
   padding:3px 8px;border-radius:6px;
   margin-bottom:8px;
 }
-.genre-musical{background:rgba(233,196,106,0.2);color:var(--gold)}
-.genre-play{background:rgba(36,157,143,0.2);color:var(--teal)}
-.genre-opera{background:rgba(231,111,81,0.2);color:var(--coral)}
-.genre-dance{background:rgba(168,130,200,0.2);color:#a882c8}
-.genre-comedy{background:rgba(255,200,87,0.2);color:#ffc857}
-.genre-cabaret{background:rgba(231,111,81,0.15);color:#e8937d}
-.genre-family{background:rgba(36,157,143,0.15);color:#5dc4b8}
-.genre-unknown{background:rgba(154,149,144,0.2);color:var(--text-dim)}
+.genre-musical{--g:#D49A12}
+.genre-play{--g:var(--theatre)}
+.genre-opera{--g:#D9502E}
+.genre-dance{--g:#8E5CC2}
+.genre-comedy{--g:#C98A00}
+.genre-cabaret{--g:#C2185B}
+.genre-family{--g:#2F8F4E}
+.genre-unknown{--g:var(--muted)}
+.show-card .genre-tag{background:color-mix(in srgb,var(--g) 16%,var(--surface));color:color-mix(in srgb,var(--g) 55%,var(--ink))}
 
 /* Share ---------------------------------------------------------------
    A card is a thing you send to a friend, so give it an explicit control
@@ -190,7 +187,7 @@ h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600}
   margin-left:auto;flex-shrink:0;
   width:44px;height:44px;border-radius:12px;
   display:inline-flex;align-items:center;justify-content:center;
-  background:none;border:1px solid rgba(255,255,255,0.10);
+  background:none;border:1px solid var(--line);
   color:var(--text-dim);cursor:pointer;
   -webkit-tap-highlight-color:transparent;
   transition:color .15s,border-color .15s;
@@ -205,7 +202,7 @@ h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600}
   position:fixed;left:50%;transform:translateX(-50%) translateY(20px);
   bottom:calc(var(--nav-h) + var(--safe-b) + 16px);
   background:var(--card);color:var(--text);
-  border:1px solid rgba(255,255,255,0.12);
+  border:1px solid var(--line);
   padding:10px 16px;border-radius:12px;
   font-size:13px;font-weight:500;
   opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;
@@ -217,7 +214,7 @@ h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600}
    one the link meant. */
 .show-card.focused{
   border-color:var(--teal);
-  box-shadow:0 0 0 1px var(--teal), 0 8px 28px rgba(36,157,143,0.18);
+  box-shadow:0 0 0 1px var(--teal), 0 8px 28px color-mix(in srgb,var(--teal) 20%,transparent);
 }
 
 /* Status badges and suburb, previously written as inline styles */
@@ -247,7 +244,7 @@ h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600}
 .cal-header{display:flex;align-items:center;justify-content:space-between;padding:8px 4px 16px}
 .cal-header h3{font-size:18px}
 .cal-header button{
-  background:var(--card);border:none;color:var(--text);
+  background:var(--surface);border:1px solid var(--line);color:var(--text);
   width:36px;height:36px;border-radius:50%;
   font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;
 }
@@ -259,20 +256,21 @@ h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600}
 .cal-cell{
   aspect-ratio:1;display:flex;align-items:center;justify-content:center;
   font-size:13px;border-radius:10px;position:relative;
-  color:var(--text-dim);cursor:pointer;transition:background .15s;
+  color:var(--text);cursor:pointer;transition:background .15s;
 }
-.cal-cell.today{color:var(--teal);font-weight:700}
+.cal-cell.today{color:var(--teal);font-weight:700;box-shadow:inset 0 0 0 2px var(--teal)}
 .cal-cell.has-shows::after{
   content:'';position:absolute;bottom:4px;
   width:6px;height:6px;border-radius:50%;background:var(--coral);
 }
 .cal-cell.has-shows.multi::after{width:10px;border-radius:3px}
-.cal-cell:active{background:var(--card)}
+.cal-cell:hover{background:var(--surface-2)}
+.cal-cell:active{background:var(--surface-2)}
 .cal-cell.other-month{opacity:0.3}
 
 /* Gantt drawer */
 .drawer-overlay{
-  position:fixed;inset:0;background:rgba(0,0,0,0.6);
+  position:fixed;inset:0;background:rgba(0,0,0,0.45);
   z-index:100;opacity:0;pointer-events:none;transition:opacity .25s;
 }
 .drawer-overlay.open{opacity:1;pointer-events:auto}
@@ -290,7 +288,7 @@ h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600}
 .drawer .drawer-date{font-size:13px;color:var(--text-dim);margin-bottom:16px}
 
 .gantt-bar{
-  background:var(--card);border-radius:8px;padding:10px 12px;margin-bottom:8px;
+  background:var(--surface-2);border-radius:8px;padding:10px 12px;margin-bottom:8px;
   border-left:3px solid var(--teal);
 }
 .gantt-bar .g-title{font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600}
@@ -299,9 +297,9 @@ h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600}
 .gantt-bar .g-dates span{color:var(--gold)}
 .gantt-bar .g-book{font-size:12px;font-weight:600;color:var(--coral);margin-top:6px}
 .gantt-bar.clickable{cursor:pointer;transition:background .15s}
-.gantt-bar.clickable:active{background:var(--surface)}
+.gantt-bar.clickable:active{background:var(--line)}
 .gantt-bar .g-range{
-  margin-top:6px;height:6px;background:rgba(36,157,143,0.2);border-radius:3px;
+  margin-top:6px;height:6px;background:var(--accent-soft);border-radius:3px;
   position:relative;overflow:hidden;
 }
 .gantt-bar .g-fill{
@@ -330,10 +328,10 @@ h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600}
 .filter-select{
   width:100%;padding:12px 14px;
   background:var(--card);color:var(--text);
-  border:1px solid rgba(255,255,255,0.08);border-radius:12px;
+  border:1px solid var(--line);border-radius:12px;
   font-family:'Inter',sans-serif;font-size:15px;
   appearance:none;-webkit-appearance:none;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M3 5l3 3 3-3' fill='none' stroke='%239a9590' stroke-width='1.5'/%3E%3C/svg%3E");
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M3 5l3 3 3-3' fill='none' stroke='%23888888' stroke-width='1.5'/%3E%3C/svg%3E");
   background-repeat:no-repeat;background-position:right 14px center;
   cursor:pointer;
 }
@@ -344,13 +342,13 @@ h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600}
 .filter-clear{
   flex:1;padding:12px;border-radius:12px;
   background:var(--card);color:var(--text-dim);
-  border:1px solid rgba(255,255,255,0.08);
+  border:1px solid var(--line);
   font-family:'Inter',sans-serif;font-size:14px;font-weight:600;
   cursor:pointer;
 }
 .filter-apply{
   flex:2;padding:12px;border-radius:12px;
-  background:var(--teal);color:#fff;border:none;
+  background:var(--teal);color:var(--on-accent);border:none;
   font-family:'Inter',sans-serif;font-size:14px;font-weight:600;
   cursor:pointer;
 }
@@ -362,7 +360,7 @@ h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600}
   display:inline-flex;align-items:center;gap:4px;
   padding:4px 10px;border-radius:16px;
   font-size:12px;font-weight:500;
-  background:rgba(36,157,143,0.15);color:var(--teal);
+  background:var(--accent-soft);color:var(--teal);
   cursor:pointer;
 }
 .filter-pill .x{font-size:14px;font-weight:700;opacity:0.7}
@@ -377,7 +375,7 @@ h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600}
   font-family:'Space Grotesk',sans-serif;
   font-size:16px;font-weight:700;color:var(--text);
   padding:16px 0 6px;margin-top:4px;
-  border-top:1px solid rgba(255,255,255,0.06);
+  border-top:1px solid var(--line);
 }
 .genre-section-header:first-child{border-top:none;padding-top:8px}
 .genre-section-count{
@@ -386,14 +384,14 @@ h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600}
 .toggle{
   flex-shrink:0;
   width:46px;height:28px;border-radius:14px;
-  background:var(--card);position:relative;cursor:pointer;
+  background:var(--line-strong);position:relative;cursor:pointer;
   transition:background .2s;border:none;
 }
 .toggle.on{background:var(--teal)}
 .toggle::after{
   content:'';position:absolute;top:3px;left:3px;
   width:22px;height:22px;border-radius:50%;
-  background:#fff;transition:transform .2s;
+  background:var(--surface);box-shadow:0 1px 2px rgba(0,0,0,.25);transition:transform .2s;
 }
 .toggle.on::after{transform:translateX(18px)}
 .filter-pill{min-height:32px}
@@ -404,7 +402,7 @@ h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600}
   height:calc(var(--nav-h) + var(--safe-b));
   padding-bottom:var(--safe-b);
   background:var(--surface);
-  border-top:1px solid rgba(255,255,255,0.06);
+  border-top:1px solid var(--line);
   display:flex;z-index:50;
 }
 .nav-btn{
@@ -421,8 +419,6 @@ h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600}
 /* Small phones: the chips need a third row here, so buy the space back
    from the chrome rather than from the listings. */
 @media (max-width:360px){
-  .header{padding:10px 14px 6px}
-  .header h1{font-size:18px}
   .tonight-hero{padding:13px 15px;margin-bottom:10px}
   .tonight-hero .count{font-size:32px}
   .tonight-hero .label{font-size:13px}
@@ -439,22 +435,33 @@ h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600}
 
 /* Desktop breakpoint */
 @media(min-width:640px){
-  .app{max-width:480px;margin:0 auto}
-  .bottom-nav{max-width:480px;left:50%;transform:translateX(-50%)}
+  .app{max-width:720px;margin:0 auto}
+  .bottom-nav{max-width:720px;left:50%;transform:translateX(-50%);border:1px solid var(--line);border-bottom:0;border-radius:16px 16px 0 0}
+  .drawer{max-width:720px;margin:0 auto}
 }
 </style>
 </head>
-<body>
-<div class="app">
-  <div class="header">
-    <h1>Sydney Theatre</h1>
-    <div class="subtitle">What's on stage</div>
+<body data-section="theatre">
+<header class="as-header">
+  <div class="as-wrap as-header-inner">
+    <a class="as-brand" href="/art-openings-syd/week.html">Art<span>Sydney</span></a>
+    <nav class="as-nav" aria-label="ArtSydney sections">
+      <a href="/art-openings-syd/week.html">This week</a>
+      <a href="/art-openings-syd/">Exhibitions</a>
+      <a href="/art-grants-dashboard/">Open calls</a>
+      <a href="/sydney-theatre/" aria-current="page">Theatre</a>
+      <a href="/art-openings-syd/galleries.html">Galleries</a>
+    </nav>
+    <div data-as-theme></div>
   </div>
+</header>
+<div class="app">
 
   <!-- Tonight Tab -->
   <div class="content">
+    <h1 class="as-visually-hidden">Sydney theatre</h1>
     <div id="tab-tonight" class="tab-panel active">
-      <div class="tonight-hero">
+      <div class="tonight-hero" style="margin-top:14px">
         <div class="date" id="tonight-date"></div>
         <div class="count-row">
           <span class="count" id="tonight-count">0</span>
@@ -573,6 +580,7 @@ h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600}
 
 <script>
 let DATA = [];
+let LOAD_FAILED = false;
 let THEATRES = {};
 let showClosed = false;
 let archiveLoaded = false;
@@ -667,7 +675,8 @@ async function init() {
     loadJSON('data-current.json?v=3', []),
     loadJSON('theatres.json?v=3', [])
   ]);
-  DATA = Array.isArray(data) && data.length ? data : sampleData();
+  DATA = Array.isArray(data) ? data : [];
+  LOAD_FAILED = !Array.isArray(data) || !data.length;
   if (Array.isArray(theatres)) theatres.forEach(t => THEATRES[t.id] = t);
   renderAll();
   openSharedShow();
@@ -684,18 +693,6 @@ async function loadJSON(url, fallback) {
   }
 }
 
-function sampleData() {
-  const today = parseLocalDate(sydneyToday());
-  const fmt = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
-  const offset = (days) => { const d = new Date(today); d.setDate(d.getDate() + days); return fmt(d); };
-  return [
-    { id:'1', title:'Hamilton', venue:'Capitol Theatre', suburb:'Haymarket', genre:'musical', status:'active', start_date:offset(-30), end_date:offset(60), booking_url:'https://www.capitoltheatre.com.au' },
-    { id:'2', title:'The Seagull', venue:'Belvoir St Theatre', suburb:'Surry Hills', genre:'play', status:'active', start_date:offset(-5), end_date:offset(21), booking_url:'https://belvoir.com.au' },
-    { id:'3', title:'La Boheme', venue:'Sydney Opera House', suburb:'Sydney', genre:'opera', status:'active', start_date:offset(-10), end_date:offset(14), booking_url:'https://opera.org.au' },
-    { id:'4', title:'Cabaret', venue:'Hayes Theatre Co', suburb:'Potts Point', genre:'cabaret', status:'active', start_date:offset(2), end_date:offset(45), booking_url:'https://hayestheatre.com.au' },
-    { id:'5', title:'Bluey\'s Big Play', venue:'Theatre Royal Sydney', suburb:'Sydney', genre:'family', status:'active', start_date:offset(-3), end_date:offset(30), booking_url:'https://www.theatreroyal.com.au' },
-  ];
-}
 
 function renderAll() { renderTonight(); renderShows(); renderCalendar(); }
 
@@ -926,7 +923,8 @@ function sortGenres(set) {
 
 function renderList(container, shows, grouped, today, query) {
   if (shows.length === 0) {
-    const what = query ? `Nothing matches &ldquo;${esc(query)}&rdquo;` : 'No shows match these filters';
+    const what = LOAD_FAILED ? 'Show listings could not be loaded. Please refresh, or try again later.'
+      : query ? `Nothing matches &ldquo;${esc(query)}&rdquo;` : 'No shows match these filters';
     container.innerHTML = `<div class="empty-state"><div class="icon">&#127917;</div><p>${what}</p></div>`;
     return;
   }

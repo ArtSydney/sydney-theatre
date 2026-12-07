@@ -436,8 +436,32 @@ h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600}
 /* Desktop breakpoint */
 @media(min-width:640px){
   .app{max-width:720px;margin:0 auto}
-  .bottom-nav{max-width:720px;left:50%;transform:translateX(-50%);border:1px solid var(--line);border-bottom:0;border-radius:16px 16px 0 0}
   .drawer{max-width:720px;margin:0 auto}
+}
+
+/* Tonight / Shows / Calendar: a floating switch, the same control the other
+   ArtSydney pages use for List / Map / Calendar. On phones it sits above the
+   ArtSydney tab bar. */
+.bottom-nav{
+  position:fixed;z-index:44;left:50%;transform:translateX(-50%);right:auto;
+  bottom:calc(var(--safe-b) + 20px);height:auto;width:auto;
+  display:flex;gap:2px;padding:4px;border:0;border-radius:999px;
+  background:var(--invert-bg);box-shadow:0 6px 24px rgba(0,0,0,.28);
+}
+.nav-btn{
+  flex:0 0 auto;flex-direction:row;gap:6px;min-height:40px;padding:0 16px;border-radius:999px;
+  color:var(--invert-ink);font-size:13px;text-transform:none;letter-spacing:0;
+}
+.nav-btn svg{width:17px;height:17px}
+.nav-btn.active{background:var(--invert-ink);color:var(--invert-bg)}
+.content{padding-bottom:calc(var(--safe-b) + 96px)}
+.toast{bottom:calc(var(--safe-b) + 80px)}
+@media (max-width:760px){
+  .bottom-nav{bottom:calc(var(--tabbar-h) + var(--safe-b) + 12px)}
+  .content{padding-bottom:84px}
+  .toast{bottom:calc(var(--tabbar-h) + var(--safe-b) + 72px)}
+  .tonight-hero{margin-top:10px !important;padding:12px 16px}
+  .tonight-hero .count{font-size:32px}
 }
 </style>
 </head>

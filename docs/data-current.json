@@ -176,8 +176,8 @@
     "snippet": ""
   },
   {
-    "id": "bd66aac4d2d8",
-    "title": "Offset at Seymour",
+    "id": "7a86c157ee97",
+    "title": "Offset",
     "venue": "Seymour Centre",
     "venue_id": "seymour-centre",
     "suburb": "Chippendale",
@@ -192,8 +192,8 @@
     "snippet": "A psychological two-hander exploring class, connection and power."
   },
   {
-    "id": "1fb8050c9b9b",
-    "title": "Every Wild Idea at Seymour",
+    "id": "b4a2294ba6ba",
+    "title": "Every Wild Idea",
     "venue": "Seymour Centre",
     "venue_id": "seymour-centre",
     "suburb": "Chippendale",
@@ -352,8 +352,8 @@
     "snippet": "Opera Australia season."
   },
   {
-    "id": "596de2e81acb",
-    "title": "The Luck Child at Seymour",
+    "id": "e86301959f04",
+    "title": "The Luck Child",
     "venue": "Seymour Centre",
     "venue_id": "seymour-centre",
     "suburb": "Chippendale",
@@ -368,8 +368,8 @@
     "snippet": "A magical, laugh-out-loud adventure with physical comedy and storytelling for all ages."
   },
   {
-    "id": "81c5b53cf083",
-    "title": "A Month in The Country at Seymour",
+    "id": "a9847570ead0",
+    "title": "A Month in The Country",
     "venue": "Seymour Centre",
     "venue_id": "seymour-centre",
     "suburb": "Chippendale",
@@ -1312,22 +1312,6 @@
     "snippet": "A beautiful, heavenly experience. 5,000 years of culture in one night. This is what you have been waiting for."
   },
   {
-    "id": "90dc6afb290d",
-    "title": "Shen Yun",
-    "venue": "Capitol Theatre",
-    "venue_id": "capitol-theatre",
-    "suburb": "Haymarket",
-    "genre": "play",
-    "status": "active",
-    "start_date": "2027-03-03",
-    "end_date": "2027-03-14",
-    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/shen-yun-sydney",
-    "price_from": null,
-    "free_event": false,
-    "source": "cityofsydney",
-    "snippet": "A beautiful, heavenly experience. 5,000 years of culture in one night. This is what you have been waiting for. "
-  },
-  {
     "id": "7a47e119535a",
     "title": "Casting Off",
     "venue": "The Pavilion Performing Arts Centre",
@@ -1536,8 +1520,8 @@
     "snippet": "When Sick Boy is offered a life free from pain, he must reckon with what he’s willing to sacrifice - and how to find joy in a world where suffering has no end-date."
   },
   {
-    "id": "bbd876000686",
-    "title": "Statues at Seymour",
+    "id": "9dcbdd7dd320",
+    "title": "Statues",
     "venue": "Seymour Centre",
     "venue_id": "seymour-centre",
     "suburb": "Chippendale",
@@ -1662,22 +1646,6 @@
     "free_event": false,
     "source": "todaytix",
     "snippet": "Noni Hazlehurst returns to Belvoir in a tour-de-force performance"
-  },
-  {
-    "id": "a44ac68fd658",
-    "title": "Game. Set. Match.",
-    "venue": "Upstairs Theatre | Belvoir St Theatre",
-    "venue_id": "belvoir-st-theatre",
-    "suburb": "Surry Hills",
-    "genre": "play",
-    "status": "active",
-    "start_date": "2027-02-10",
-    "end_date": "2027-03-07",
-    "booking_url": "https://www.todaytix.com/sydney/shows/48130-game-set-match",
-    "price_from": 83,
-    "free_event": false,
-    "source": "todaytix",
-    "snippet": "Megan Wilding’s acclaimed battle of wits and some home truths."
   },
   {
     "id": "fe2532e9614b",
@@ -1808,22 +1776,6 @@
     "snippet": ""
   },
   {
-    "id": "1bc5c3a051d9",
-    "title": "RAW Comedy 2027",
-    "venue": "Riverside Theatres",
-    "venue_id": "riverside-theatres",
-    "suburb": "Parramatta",
-    "genre": "comedy",
-    "status": "active",
-    "start_date": "2027-02-05",
-    "end_date": "2027-02-05",
-    "booking_url": "https://riversideparramatta.com.au/whats-on/raw-comedy/",
-    "price_from": null,
-    "free_event": false,
-    "source": "venue-feed",
-    "snippet": ""
-  },
-  {
     "id": "b232ba1d32f2",
     "title": "Goat Yarns: A Lunar New Year Festival",
     "venue": "Riverside Theatres",
@@ -1853,22 +1805,6 @@
     "price_from": 84,
     "free_event": false,
     "source": "todaytix",
-    "snippet": ""
-  },
-  {
-    "id": "48741a7e6fd9",
-    "title": "Goat Yarns",
-    "venue": "Riverside Theatres",
-    "venue_id": "riverside-theatres",
-    "suburb": "Parramatta",
-    "genre": "play",
-    "status": "active",
-    "start_date": "2027-02-03",
-    "end_date": "2027-02-04",
-    "booking_url": "https://riversideparramatta.com.au/whats-on/goat-yarns-a-lunar-new-year-festival/",
-    "price_from": null,
-    "free_event": false,
-    "source": "venue-feed",
     "snippet": ""
   },
   {
@@ -2288,8 +2224,8 @@
     "snippet": ""
   },
   {
-    "id": "10a47c91e733",
-    "title": "Peter Allen: Not The Boy Next Door at Hayes Theatre Co",
+    "id": "51bd00de8fad-hayes-theatre",
+    "title": "Peter Allen: Not The Boy Next Door",
     "venue": "Hayes Theatre",
     "venue_id": "hayes-theatre",
     "suburb": "Potts Point",
@@ -2400,6 +2336,22 @@
     "snippet": ""
   },
   {
+    "id": "a44ac68fd658",
+    "title": "Game. Set. Match.",
+    "venue": "Upstairs Theatre | Belvoir St Theatre",
+    "venue_id": "belvoir-st-theatre",
+    "suburb": "Surry Hills",
+    "genre": "play",
+    "status": "active",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-23",
+    "booking_url": "https://www.todaytix.com/sydney/shows/48130-game-set-match",
+    "price_from": 83,
+    "free_event": false,
+    "source": "todaytix",
+    "snippet": "Megan Wilding’s acclaimed battle of wits and some home truths."
+  },
+  {
     "id": "e241605c046d",
     "title": "Into Space (Sydney premiere)",
     "venue": "Sydney Opera House",
@@ -2480,8 +2432,8 @@
     "snippet": "Opera Australia season."
   },
   {
-    "id": "fc77326a6648",
-    "title": "New Year’s Eve: Opera at Sydney Opera House",
+    "id": "76691d1cfa92",
+    "title": "New Year’s Eve: Opera",
     "venue": "Sydney Opera House",
     "venue_id": "sydney-opera-house",
     "suburb": "Sydney",
@@ -2784,38 +2736,6 @@
     "snippet": "An adaptation of the epic poem 'Beowulf'. Here, there be dragons."
   },
   {
-    "id": "ea8b63112add",
-    "title": "SIX the Musical",
-    "venue": "Theatre Royal Sydney",
-    "venue_id": "theatre-royal",
-    "suburb": "Sydney",
-    "genre": "musical",
-    "status": "active",
-    "start_date": "2026-12-11",
-    "end_date": "2026-12-20",
-    "booking_url": "https://www.todaytix.com/sydney/shows/40215-six-the-musical-sydney",
-    "price_from": 71,
-    "free_event": false,
-    "source": "todaytix",
-    "snippet": "Remixing five hundred years of history into an 80-minute electrifying pop-concert fit for royalty."
-  },
-  {
-    "id": "15bacad1856c",
-    "title": "The Gentleman Magician’s Magical Soirée",
-    "venue": "Castlereagh Boutique Hotel",
-    "venue_id": "castlereagh-hotel",
-    "suburb": "Sydney",
-    "genre": "cabaret",
-    "status": "active",
-    "start_date": "2026-12-11",
-    "end_date": "2026-12-25",
-    "booking_url": "https://www.todaytix.com/sydney/shows/46980-the-gentleman-magicians-magical-soiree",
-    "price_from": 45,
-    "free_event": false,
-    "source": "todaytix",
-    "snippet": "See a world class magic show intertwined with intriguing stories about early Sydney town."
-  },
-  {
     "id": "b3c55a4c8628",
     "title": "The Choir of Man",
     "venue": "Sydney Opera House",
@@ -3024,22 +2944,6 @@
     "snippet": "A three-course Christmas dinner with award-winning Burlesque & Cabaret stars in Surry Hills."
   },
   {
-    "id": "2bef861a48de",
-    "title": "A Beautiful Noise: The Neil Diamond Musical",
-    "venue": "Sydney Lyric Theatre",
-    "venue_id": "sydney-lyric-theatre",
-    "suburb": "Sydney",
-    "genre": "musical",
-    "status": "active",
-    "start_date": "2026-12-09",
-    "end_date": "2027-02-14",
-    "booking_url": "https://www.todaytix.com/sydney/shows/47040-a-beautiful-noise-at-the-sydney-lyric-theatre",
-    "price_from": null,
-    "free_event": false,
-    "source": "todaytix",
-    "snippet": "The inspiring, energy-filled musical memoir"
-  },
-  {
     "id": "aa62f8527389",
     "title": "Diva",
     "venue": "Eternity Playhouse",
@@ -3120,22 +3024,6 @@
     "snippet": "Fall into the unsettling world of Richard Foreman’s cult masterpiece of slapstick anarchy and existential bite."
   },
   {
-    "id": "b2d54a6fe65e",
-    "title": "Infinite Scroll - A Late Night Sketch Comedy Show",
-    "venue": "Old Fitz Theatre",
-    "venue_id": "old-fitz-theatre",
-    "suburb": "Woolloomooloo",
-    "genre": "musical",
-    "status": "active",
-    "start_date": "2026-12-08",
-    "end_date": "2026-12-13",
-    "booking_url": "https://purchase.oldfitztheatre.com.au/EventAvailability?EventId=2801",
-    "price_from": null,
-    "free_event": false,
-    "source": "venue-feed",
-    "snippet": "Late Night at Old Fitz Theatre. The Old Fitz’s first ever Chicago-style sketch comedy show. A six person cast dives headfirst into the double-edged sword of social media."
-  },
-  {
     "id": "b04da46f4ede",
     "title": "The Greatest Christmas Show",
     "venue": "Riverside Theatres",
@@ -3152,22 +3040,6 @@
     "snippet": ""
   },
   {
-    "id": "731799abd0b2",
-    "title": "The Coconut Children",
-    "venue": "Belvoir St Theatre",
-    "venue_id": "belvoir-st-theatre",
-    "suburb": "Surry Hills",
-    "genre": "play",
-    "status": "active",
-    "start_date": "2026-12-08",
-    "end_date": "2026-12-20",
-    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/the-coconut-children",
-    "price_from": null,
-    "free_event": false,
-    "source": "cityofsydney",
-    "snippet": "Vivian Pham’s bestselling novel debuts on stage"
-  },
-  {
     "id": "2ccc1d78206f",
     "title": "Infinite Scroll",
     "venue": "The Old Fitzroy Theatre",
@@ -3177,75 +3049,11 @@
     "status": "active",
     "start_date": "2026-12-08",
     "end_date": "2026-12-13",
-    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/infinite-scroll",
+    "booking_url": "https://purchase.oldfitztheatre.com.au/EventAvailability?EventId=2801",
     "price_from": null,
     "free_event": false,
     "source": "cityofsydney",
     "snippet": "Get off your phone and come see a live comedy show… about being addicted to your phone."
-  },
-  {
-    "id": "31a051f8a3b0",
-    "title": "Cirque Du Soleil KOOZA",
-    "venue": "The Entertainment Quarter",
-    "venue_id": "entertainment-quarter",
-    "suburb": "Moore Park",
-    "genre": "play",
-    "status": "active",
-    "start_date": "2026-12-07",
-    "end_date": "2027-01-03",
-    "booking_url": "https://www.todaytix.com/sydney/shows/45782-cirque-du-soleil-kooza-sydney",
-    "price_from": 64,
-    "free_event": false,
-    "source": "todaytix",
-    "snippet": "The internationally acclaimed Cirque du Soleil production ‘Kooza’ is coming to Sydney in 2026 with tickets on sale now."
-  },
-  {
-    "id": "724c6bb50d10",
-    "title": "Wake in Fright",
-    "venue": "Belvoir St Theatre",
-    "venue_id": "belvoir-st-theatre",
-    "suburb": "Surry Hills",
-    "genre": "play",
-    "status": "active",
-    "start_date": "2026-12-07",
-    "end_date": "2026-12-19",
-    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/wake-in-fright",
-    "price_from": null,
-    "free_event": false,
-    "source": "cityofsydney",
-    "snippet": "Beer. Horror. Maaaaate."
-  },
-  {
-    "id": "6a95ce9b4579",
-    "title": "Silver Tongue",
-    "venue": "Hayes Theatre Co",
-    "venue_id": "hayes-theatre",
-    "suburb": "Potts Point",
-    "genre": "play",
-    "status": "active",
-    "start_date": "2026-12-07",
-    "end_date": "2026-12-19",
-    "booking_url": "https://www.todaytix.com/sydney/shows/45328-silver-tongue-hayes-theatre-co-2026",
-    "price_from": 81,
-    "free_event": false,
-    "source": "todaytix",
-    "snippet": "Set sail for a wild voyage."
-  },
-  {
-    "id": "7165153ad99a",
-    "title": "Collide",
-    "venue": "Riverside Theatres",
-    "venue_id": "riverside-theatres",
-    "suburb": "Parramatta",
-    "genre": "play",
-    "status": "active",
-    "start_date": "2026-12-07",
-    "end_date": "2026-12-07",
-    "booking_url": "https://riversideparramatta.com.au/whats-on/collide/",
-    "price_from": null,
-    "free_event": false,
-    "source": "venue-feed",
-    "snippet": ""
   },
   {
     "id": "1de05251c34b",
@@ -3264,12 +3072,12 @@
     "snippet": "A sharp, big-hearted Christmas rom-com about friendship, ambition, unfortunate timing and the strange hope that people might yet become their best selves."
   },
   {
-    "id": "724c6bb50d10-carriageworks",
+    "id": "724c6bb50d10",
     "title": "Wake In Fright",
     "venue": "Bay 20 | Carriageworks",
     "venue_id": "carriageworks",
     "suburb": "Eveleigh",
-    "genre": "unknown",
+    "genre": "play",
     "status": "active",
     "start_date": "2026-12-02",
     "end_date": "2026-12-19",
@@ -3277,7 +3085,7 @@
     "price_from": 86,
     "free_event": false,
     "source": "todaytix",
-    "snippet": ""
+    "snippet": "Beer. Horror. Maaaaate."
   },
   {
     "id": "188512a29e74",
@@ -3325,7 +3133,7 @@
     "price_from": 58,
     "free_event": false,
     "source": "todaytix",
-    "snippet": ""
+    "snippet": "Vivian Pham’s bestselling novel debuts on stage"
   },
   {
     "id": "16a0e9e038d4",
@@ -3376,6 +3184,38 @@
     "snippet": ""
   },
   {
+    "id": "2bef861a48de",
+    "title": "A Beautiful Noise: The Neil Diamond Musical",
+    "venue": "Sydney Lyric Theatre",
+    "venue_id": "sydney-lyric-theatre",
+    "suburb": "Sydney",
+    "genre": "musical",
+    "status": "active",
+    "start_date": "2026-11-14",
+    "end_date": "2027-02-14",
+    "booking_url": "https://www.todaytix.com/sydney/shows/47040-a-beautiful-noise-at-the-sydney-lyric-theatre",
+    "price_from": null,
+    "free_event": false,
+    "source": "todaytix",
+    "snippet": "The inspiring, energy-filled musical memoir"
+  },
+  {
+    "id": "6a95ce9b4579",
+    "title": "Silver Tongue",
+    "venue": "Hayes Theatre Co",
+    "venue_id": "hayes-theatre",
+    "suburb": "Potts Point",
+    "genre": "play",
+    "status": "active",
+    "start_date": "2026-11-13",
+    "end_date": "2026-12-12",
+    "booking_url": "https://www.todaytix.com/sydney/shows/45328-silver-tongue-hayes-theatre-co-2026",
+    "price_from": 81,
+    "free_event": false,
+    "source": "todaytix",
+    "snippet": "Set sail for a wild voyage."
+  },
+  {
     "id": "aa320f190e2e",
     "title": "The Gospel According to Paul at Sydney Theatre Company",
     "venue": "Wharf 1 Theatre - Walsh Bay Arts Precinct",
@@ -3422,6 +3262,38 @@
     "free_event": false,
     "source": "todaytix",
     "snippet": ""
+  },
+  {
+    "id": "31a051f8a3b0",
+    "title": "Cirque Du Soleil KOOZA",
+    "venue": "The Entertainment Quarter",
+    "venue_id": "entertainment-quarter",
+    "suburb": "Moore Park",
+    "genre": "play",
+    "status": "active",
+    "start_date": "2026-10-17",
+    "end_date": "2027-01-03",
+    "booking_url": "https://www.todaytix.com/sydney/shows/45782-cirque-du-soleil-kooza-sydney",
+    "price_from": 64,
+    "free_event": false,
+    "source": "todaytix",
+    "snippet": "The internationally acclaimed Cirque du Soleil production ‘Kooza’ is coming to Sydney in 2026 with tickets on sale now."
+  },
+  {
+    "id": "ea8b63112add",
+    "title": "SIX the Musical",
+    "venue": "Theatre Royal Sydney",
+    "venue_id": "theatre-royal",
+    "suburb": "Sydney",
+    "genre": "musical",
+    "status": "active",
+    "start_date": "2026-10-09",
+    "end_date": "2026-12-20",
+    "booking_url": "https://www.todaytix.com/sydney/shows/40215-six-the-musical-sydney",
+    "price_from": 71,
+    "free_event": false,
+    "source": "todaytix",
+    "snippet": "Remixing five hundred years of history into an 80-minute electrifying pop-concert fit for royalty."
   },
   {
     "id": "d98a31c031a2",
@@ -3502,6 +3374,22 @@
     "free_event": false,
     "source": "cityofsydney",
     "snippet": "It's your Monday night stand-up, sketch comedy delight! Live, curated, professional, fresh, independent & weird."
+  },
+  {
+    "id": "15bacad1856c",
+    "title": "The Gentleman Magician’s Magical Soirée",
+    "venue": "Castlereagh Boutique Hotel",
+    "venue_id": "castlereagh-hotel",
+    "suburb": "Sydney",
+    "genre": "cabaret",
+    "status": "active",
+    "start_date": "2026-05-17",
+    "end_date": "2026-12-25",
+    "booking_url": "https://www.todaytix.com/sydney/shows/46980-the-gentleman-magicians-magical-soiree",
+    "price_from": 45,
+    "free_event": false,
+    "source": "todaytix",
+    "snippet": "See a world class magic show intertwined with intriguing stories about early Sydney town."
   },
   {
     "id": "c99259decf44",

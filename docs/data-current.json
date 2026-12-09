@@ -1600,6 +1600,22 @@
     "snippet": ""
   },
   {
+    "id": "8f8ad32d7cde",
+    "title": "Lucky Stiff",
+    "venue": "Hayes Theatre",
+    "venue_id": "hayes-theatre",
+    "suburb": "Potts Point",
+    "genre": "play",
+    "status": "active",
+    "start_date": "2027-02-12",
+    "end_date": "2027-03-13",
+    "booking_url": "https://www.todaytix.com/sydney/shows/48175-lucky-stiff-hayes",
+    "price_from": 89,
+    "free_event": false,
+    "source": "todaytix",
+    "snippet": ""
+  },
+  {
     "id": "51bd00de8fad",
     "title": "Peter Allen: Not The Boy Next Door",
     "venue": "Riverside Theatres",
@@ -2480,6 +2496,22 @@
     "snippet": "Don't miss some of Australia’s most beloved comedians at the 2026 Sydney Comedy Revue at the iconic State Theatre"
   },
   {
+    "id": "136d4b533faf",
+    "title": "Rooftop Comedy - Glebe",
+    "venue": "185 Glebe Point Rd",
+    "venue_id": "",
+    "suburb": "Glebe",
+    "genre": "comedy",
+    "status": "active",
+    "start_date": "2026-12-28",
+    "end_date": "2027-03-04",
+    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/the-drummer-comedy-featuring-annie-boyle",
+    "price_from": null,
+    "free_event": false,
+    "source": "cityofsydney",
+    "snippet": "The funniest comedians in Sydney are coming to The Drummer every month!"
+  },
+  {
     "id": "0f72f48b078d",
     "title": "Great Opera Hits",
     "venue": "Sydney Opera House",
@@ -2944,6 +2976,22 @@
     "snippet": "A three-course Christmas dinner with award-winning Burlesque & Cabaret stars in Surry Hills."
   },
   {
+    "id": "da05c7b9ff14",
+    "title": "Paradise Hotel",
+    "venue": "KXT (Kings Cross Theatre)",
+    "venue_id": "kxt",
+    "suburb": "Ultimo",
+    "genre": "play",
+    "status": "active",
+    "start_date": "2026-12-09",
+    "end_date": "2026-12-19",
+    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/paradise-hotel",
+    "price_from": null,
+    "free_event": false,
+    "source": "cityofsydney",
+    "snippet": "Fall into the unsettling world of Richard Foreman’s cult masterpiece of slapstick anarchy and existential bite."
+  },
+  {
     "id": "aa62f8527389",
     "title": "Diva",
     "venue": "Eternity Playhouse",
@@ -3006,38 +3054,6 @@
     "free_event": true,
     "source": "cityofsydney",
     "snippet": "Community choirs from Woolloomooloo, Glebe and Green Square celebrate with festive songs."
-  },
-  {
-    "id": "da05c7b9ff14",
-    "title": "Paradise Hotel",
-    "venue": "KXT (Kings Cross Theatre)",
-    "venue_id": "kxt",
-    "suburb": "Ultimo",
-    "genre": "play",
-    "status": "active",
-    "start_date": "2026-12-08",
-    "end_date": "2026-12-19",
-    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/paradise-hotel",
-    "price_from": null,
-    "free_event": false,
-    "source": "cityofsydney",
-    "snippet": "Fall into the unsettling world of Richard Foreman’s cult masterpiece of slapstick anarchy and existential bite."
-  },
-  {
-    "id": "b04da46f4ede",
-    "title": "The Greatest Christmas Show",
-    "venue": "Riverside Theatres",
-    "venue_id": "riverside-theatres",
-    "suburb": "Parramatta",
-    "genre": "play",
-    "status": "active",
-    "start_date": "2026-12-08",
-    "end_date": "2026-12-08",
-    "booking_url": "https://riversideparramatta.com.au/whats-on/the-greatest-christmas-show/",
-    "price_from": null,
-    "free_event": false,
-    "source": "venue-feed",
-    "snippet": ""
   },
   {
     "id": "2ccc1d78206f",
@@ -3386,7 +3402,7 @@
     "start_date": "2026-05-17",
     "end_date": "2026-12-25",
     "booking_url": "https://www.todaytix.com/sydney/shows/46980-the-gentleman-magicians-magical-soiree",
-    "price_from": 45,
+    "price_from": 40,
     "free_event": false,
     "source": "todaytix",
     "snippet": "See a world class magic show intertwined with intriguing stories about early Sydney town."

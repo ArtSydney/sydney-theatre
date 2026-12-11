@@ -784,6 +784,22 @@
     "snippet": "After more than a decade away from solo performance, beloved Australian comedian Denise Scott is making a triumphant return to the stage with her most personal show yet"
   },
   {
+    "id": "b920964d5c49",
+    "title": "Superwog - Big Daddy Energy Encore!",
+    "venue": "The Pavilion Performing Arts Centre",
+    "venue_id": "the-pavilion-performing-arts-centre",
+    "suburb": "Sutherland",
+    "genre": "comedy",
+    "status": "active",
+    "start_date": "2027-05-01",
+    "end_date": "2027-05-01",
+    "booking_url": "https://thepavilionarts.au/",
+    "price_from": null,
+    "free_event": false,
+    "source": "venue-feed",
+    "snippet": ""
+  },
+  {
     "id": "f1db8e1cd486",
     "title": "END OF THE RAINBOW",
     "venue": "Ensemble Theatre",
@@ -859,6 +875,22 @@
     "end_date": "2027-05-02",
     "booking_url": "https://www.todaytix.com/sydney/shows/48251-pinchgut-operas-egisto",
     "price_from": 77,
+    "free_event": false,
+    "source": "todaytix",
+    "snippet": ""
+  },
+  {
+    "id": "0a35445ebbd4",
+    "title": "To Kill a Mockingbird",
+    "venue": "Theatre Royal Sydney",
+    "venue_id": "theatre-royal",
+    "suburb": "Sydney",
+    "genre": "play",
+    "status": "active",
+    "start_date": "2027-04-24",
+    "end_date": "2027-06-06",
+    "booking_url": "https://www.todaytix.com/sydney/shows/48729-to-kill-a-mockingbird-trs-2027",
+    "price_from": 84,
     "free_event": false,
     "source": "todaytix",
     "snippet": ""
@@ -1312,6 +1344,22 @@
     "snippet": ""
   },
   {
+    "id": "032ea38ae649",
+    "title": "Moulin Rouge! The Musical",
+    "venue": "Sydney Lyric Theatre",
+    "venue_id": "sydney-lyric-theatre",
+    "suburb": "Sydney",
+    "genre": "musical",
+    "status": "active",
+    "start_date": "2027-03-09",
+    "end_date": "2027-05-30",
+    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/moulin-rouge-the-musical",
+    "price_from": null,
+    "free_event": false,
+    "source": "cityofsydney",
+    "snippet": "Experience the spectacular!"
+  },
+  {
     "id": "4afa2c2282d0",
     "title": "As You Like It",
     "venue": "The Playhouse | Sydney Opera House",
@@ -1421,6 +1469,22 @@
     "price_from": null,
     "free_event": false,
     "source": "venue-feed",
+    "snippet": ""
+  },
+  {
+    "id": "46ec51412c68",
+    "title": "A Beginners Guide To Ancient Egypt",
+    "venue": "Riverside Live at PHIVE",
+    "venue_id": "riverside-theatres",
+    "suburb": "Parramatta",
+    "genre": "unknown",
+    "status": "active",
+    "start_date": "2027-02-26",
+    "end_date": "2027-02-26",
+    "booking_url": "https://www.todaytix.com/sydney/shows/48642-a-beginners-guide-to-ancient-egypt-riverside",
+    "price_from": 40,
+    "free_event": false,
+    "source": "todaytix",
     "snippet": ""
   },
   {
@@ -1578,7 +1642,7 @@
     "start_date": "2027-02-17",
     "end_date": "2027-02-20",
     "booking_url": "https://riversideparramatta.com.au/whats-on/slurs-from-the-heart/",
-    "price_from": null,
+    "price_from": 50,
     "free_event": false,
     "source": "venue-feed",
     "snippet": ""
@@ -1818,7 +1882,7 @@
     "start_date": "2027-02-05",
     "end_date": "2027-02-05",
     "booking_url": "https://riversideparramatta.com.au/whats-on/raw-comedy/",
-    "price_from": null,
+    "price_from": 25,
     "free_event": false,
     "source": "venue-feed",
     "snippet": ""
@@ -1914,7 +1978,7 @@
     "start_date": "2027-01-30",
     "end_date": "2027-01-30",
     "booking_url": "https://riversideparramatta.com.au/whats-on/emma-pask-quartet/",
-    "price_from": null,
+    "price_from": 49,
     "free_event": false,
     "source": "venue-feed",
     "snippet": ""
@@ -1962,7 +2026,7 @@
     "start_date": "2027-01-29",
     "end_date": "2027-01-29",
     "booking_url": "https://riversideparramatta.com.au/whats-on/zodiac/",
-    "price_from": null,
+    "price_from": 40,
     "free_event": false,
     "source": "venue-feed",
     "snippet": ""
@@ -2138,7 +2202,7 @@
     "start_date": "2027-01-21",
     "end_date": "2027-01-23",
     "booking_url": "https://riversideparramatta.com.au/whats-on/a-loved-woman/",
-    "price_from": null,
+    "price_from": 64,
     "free_event": false,
     "source": "venue-feed",
     "snippet": ""
@@ -2186,7 +2250,7 @@
     "start_date": "2027-01-16",
     "end_date": "2027-01-16",
     "booking_url": "https://riversideparramatta.com.au/whats-on/duo-ruut/",
-    "price_from": null,
+    "price_from": 50,
     "free_event": false,
     "source": "venue-feed",
     "snippet": ""
@@ -2298,7 +2362,7 @@
     "start_date": "2027-01-13",
     "end_date": "2027-01-16",
     "booking_url": "https://riversideparramatta.com.au/whats-on/the-quizzical-mr-jeff/",
-    "price_from": null,
+    "price_from": 35,
     "free_event": false,
     "source": "venue-feed",
     "snippet": ""
@@ -2346,7 +2410,7 @@
     "start_date": "2027-01-11",
     "end_date": "2027-01-12",
     "booking_url": "https://riversideparramatta.com.au/whats-on/the-boy-who-found-his-way-home/",
-    "price_from": null,
+    "price_from": 27.5,
     "free_event": false,
     "source": "venue-feed",
     "snippet": ""
@@ -2624,6 +2688,22 @@
     "snippet": "Sold out: an all-star afternoon of musical theatre, cabaret, drag, comedy and live music at The Beresford."
   },
   {
+    "id": "772164ef1d97",
+    "title": "Showing: A Moot Point",
+    "venue": "Old Fitz Theatre",
+    "venue_id": "old-fitz-theatre",
+    "suburb": "Woolloomooloo",
+    "genre": "play",
+    "status": "active",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-20",
+    "booking_url": "https://purchase.oldfitztheatre.com.au/EventAvailability?EventId=8601",
+    "price_from": null,
+    "free_event": false,
+    "source": "venue-feed",
+    "snippet": "A work-in-progress showing of A MOOT POINT by Jack Kearney, raising funds for the production's world premiere season in 2027 at Perth Fringe."
+  },
+  {
     "id": "5ebb442e6565",
     "title": "Camp as Christmas: Wonder Mama's Christmas Cabaret",
     "venue": "Qtopia Sydney",
@@ -2686,6 +2766,22 @@
     "free_event": false,
     "source": "cityofsydney",
     "snippet": "Sydney premiere of You Cannot Make a Deal with a Tiger at Neilson Studio, with RFP Junior Company performing Labyrinth."
+  },
+  {
+    "id": "b4c7248a5088",
+    "title": "Cabaret Rouge: A Xmas Revue",
+    "venue": "Two80 Cabaret",
+    "venue_id": "",
+    "suburb": "Surry Hills",
+    "genre": "play",
+    "status": "active",
+    "start_date": "2026-12-17",
+    "end_date": "2026-12-18",
+    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/cabaret-rouge-a-xmas-revue",
+    "price_from": null,
+    "free_event": false,
+    "source": "cityofsydney",
+    "snippet": "A three-course Christmas dinner with award-winning Burlesque & Cabaret stars in Surry Hills."
   },
   {
     "id": "ac0563e7c8b4",
@@ -2848,6 +2944,22 @@
     "snippet": ""
   },
   {
+    "id": "da05c7b9ff14",
+    "title": "Paradise Hotel",
+    "venue": "KXT (Kings Cross Theatre)",
+    "venue_id": "kxt",
+    "suburb": "Ultimo",
+    "genre": "play",
+    "status": "active",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-19",
+    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/paradise-hotel",
+    "price_from": null,
+    "free_event": false,
+    "source": "cityofsydney",
+    "snippet": "Fall into the unsettling world of Richard Foreman’s cult masterpiece of slapstick anarchy and existential bite."
+  },
+  {
     "id": "b3c55a4c8628",
     "title": "The Choir of Man",
     "venue": "Sydney Opera House",
@@ -2878,6 +2990,38 @@
     "free_event": false,
     "source": "venue-feed",
     "snippet": "Reading at Old Fitz Theatre."
+  },
+  {
+    "id": "5e095fa06b35",
+    "title": "DIVA starring Vivienne Powell",
+    "venue": "Eternity Playhouse",
+    "venue_id": "eternity-playhouse",
+    "suburb": "Darlinghurst",
+    "genre": "play",
+    "status": "active",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-20",
+    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/diva",
+    "price_from": null,
+    "free_event": false,
+    "source": "cityofsydney",
+    "snippet": "At the heart of Diva is the powerful connection between music and memory"
+  },
+  {
+    "id": "0f372239da72",
+    "title": "A Very Cabaret Christmas",
+    "venue": "Riverside Theatres",
+    "venue_id": "riverside-theatres",
+    "suburb": "Parramatta",
+    "genre": "cabaret",
+    "status": "active",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-12",
+    "booking_url": "https://riversideparramatta.com.au/whats-on/a-very-cabaret-christmas/",
+    "price_from": 34.25,
+    "free_event": false,
+    "source": "venue-feed",
+    "snippet": ""
   },
   {
     "id": "85fc50e06454",
@@ -2976,22 +3120,6 @@
     "snippet": ""
   },
   {
-    "id": "da05c7b9ff14",
-    "title": "Paradise Hotel",
-    "venue": "KXT (Kings Cross Theatre)",
-    "venue_id": "kxt",
-    "suburb": "Ultimo",
-    "genre": "play",
-    "status": "active",
-    "start_date": "2026-12-10",
-    "end_date": "2026-12-19",
-    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/paradise-hotel",
-    "price_from": null,
-    "free_event": false,
-    "source": "cityofsydney",
-    "snippet": "Fall into the unsettling world of Richard Foreman’s cult masterpiece of slapstick anarchy and existential bite."
-  },
-  {
     "id": "4868fe0ebdab",
     "title": "Faulty Towers The Dining Experience",
     "venue": "Castlereagh Boutique Hotel",
@@ -3024,45 +3152,13 @@
     "snippet": "Gay book club"
   },
   {
-    "id": "5e095fa06b35",
-    "title": "DIVA starring Vivienne Powell",
-    "venue": "Eternity Playhouse",
-    "venue_id": "eternity-playhouse",
-    "suburb": "Darlinghurst",
-    "genre": "play",
-    "status": "active",
-    "start_date": "2026-12-10",
-    "end_date": "2026-12-20",
-    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/diva",
-    "price_from": null,
-    "free_event": false,
-    "source": "cityofsydney",
-    "snippet": "At the heart of Diva is the powerful connection between music and memory"
-  },
-  {
-    "id": "0f372239da72",
-    "title": "A Very Cabaret Christmas",
-    "venue": "Riverside Theatres",
-    "venue_id": "riverside-theatres",
-    "suburb": "Parramatta",
-    "genre": "cabaret",
-    "status": "active",
-    "start_date": "2026-12-10",
-    "end_date": "2026-12-12",
-    "booking_url": "https://riversideparramatta.com.au/whats-on/a-very-cabaret-christmas/",
-    "price_from": 34.25,
-    "free_event": false,
-    "source": "venue-feed",
-    "snippet": ""
-  },
-  {
     "id": "987503463f6b",
     "title": "Viola and Sebastian by Ames May Nunn",
     "venue": "Old Fitz Theatre",
     "venue_id": "old-fitz-theatre",
     "suburb": "Woolloomooloo",
     "genre": "play",
-    "status": "active",
+    "status": "closed",
     "start_date": "2026-12-10",
     "end_date": "2026-12-10",
     "booking_url": "https://purchase.oldfitztheatre.com.au/EventAvailability?EventId=7201",
@@ -3078,7 +3174,7 @@
     "venue_id": "concourse-chatswood",
     "suburb": "Chatswood",
     "genre": "play",
-    "status": "active",
+    "status": "closed",
     "start_date": "2026-12-10",
     "end_date": "2026-12-10",
     "booking_url": "https://www.todaytix.com/sydney/shows/48650-jenny-tian-when-life-gives-you-oranges-concourse",
@@ -3086,22 +3182,6 @@
     "free_event": false,
     "source": "todaytix",
     "snippet": ""
-  },
-  {
-    "id": "b4c7248a5088",
-    "title": "Cabaret Rouge: A Xmas Revue",
-    "venue": "Two80 Cabaret",
-    "venue_id": "",
-    "suburb": "Surry Hills",
-    "genre": "play",
-    "status": "active",
-    "start_date": "2026-12-10",
-    "end_date": "2026-12-18",
-    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/cabaret-rouge-a-xmas-revue",
-    "price_from": null,
-    "free_event": false,
-    "source": "cityofsydney",
-    "snippet": "A three-course Christmas dinner with award-winning Burlesque & Cabaret stars in Surry Hills."
   },
   {
     "id": "aa62f8527389",

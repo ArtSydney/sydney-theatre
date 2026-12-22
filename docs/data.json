@@ -117,7 +117,7 @@
     "venue": "City Recital Hall",
     "venue_id": "city-recital-hall",
     "suburb": "Sydney",
-    "genre": "unknown",
+    "genre": "opera",
     "status": "active",
     "start_date": "2027-11-04",
     "end_date": "2027-11-10",
@@ -125,7 +125,7 @@
     "price_from": 77,
     "free_event": false,
     "source": "todaytix",
-    "snippet": ""
+    "snippet": "Let the games begin"
   },
   {
     "id": "a89972b55dfd",
@@ -526,6 +526,22 @@
     "free_event": false,
     "source": "todaytix",
     "snippet": ""
+  },
+  {
+    "id": "87f9c39b9e3f",
+    "title": "Erth’s DINOSAURS",
+    "venue": "The Pavilion Performing Arts Centre",
+    "venue_id": "the-pavilion-performing-arts-centre",
+    "suburb": "Sutherland",
+    "genre": "unknown",
+    "status": "active",
+    "start_date": "2027-07-05",
+    "end_date": "2027-07-05",
+    "booking_url": "https://thepavilionarts.au/",
+    "price_from": null,
+    "free_event": false,
+    "source": "venue-feed",
+    "snippet": "Blending breathtaking puppetry with cutting-edge storytelling, Erth’s Dinosaurs is as educational as it is epic."
   },
   {
     "id": "833436fd33fc",
@@ -1712,6 +1728,22 @@
     "snippet": "A musical play celebrating the life and legacy of Australian costume designer Orry-Kelly."
   },
   {
+    "id": "e69d20a21dbc",
+    "title": "Songs For Sad Clowns",
+    "venue": "Red Rattler",
+    "venue_id": "",
+    "suburb": "Marrickville",
+    "genre": "play",
+    "status": "active",
+    "start_date": "2027-02-25",
+    "end_date": "2027-02-25",
+    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/songs-for-sad-clowns",
+    "price_from": null,
+    "free_event": true,
+    "source": "cityofsydney",
+    "snippet": "An immersive performance blending live music, cabaret and Asian artforms exploring identity and community."
+  },
+  {
     "id": "f799ceb63d80",
     "title": "Black is the Color of My Voice",
     "venue": "Seymour Centre",
@@ -1930,7 +1962,7 @@
     "start_date": "2027-02-10",
     "end_date": "2027-02-10",
     "booking_url": "https://www.todaytix.com/sydney/shows/48465-disneys-moana-live-to-film",
-    "price_from": 91,
+    "price_from": 49,
     "free_event": false,
     "source": "todaytix",
     "snippet": ""
@@ -2880,6 +2912,22 @@
     "snippet": "The smash-hit, foot-stomping, feel-good pub musical opens this December"
   },
   {
+    "id": "f078034089a9",
+    "title": "Beowulf at KXT Underground",
+    "venue": "KXT on Broadway",
+    "venue_id": "kxt",
+    "suburb": "Ultimo",
+    "genre": "play",
+    "status": "active",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-23",
+    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/beowulf-at-kxt-underground",
+    "price_from": null,
+    "free_event": false,
+    "source": "cityofsydney",
+    "snippet": "An adaptation of the epic poem 'Beowulf'. Here, there be dragons."
+  },
+  {
     "id": "188512a29e74-capitol-theatre",
     "title": "The Nutcracker",
     "venue": "Capitol Theatre",
@@ -2894,22 +2942,6 @@
     "free_event": false,
     "source": "cityofsydney",
     "snippet": "Ballet's most beloved Christmas story with a live orchestra. Now playing at the Capitol Theatre. Must close 23 December."
-  },
-  {
-    "id": "f078034089a9",
-    "title": "Beowulf at KXT Underground",
-    "venue": "KXT on Broadway",
-    "venue_id": "kxt",
-    "suburb": "Ultimo",
-    "genre": "play",
-    "status": "active",
-    "start_date": "2026-12-21",
-    "end_date": "2026-12-23",
-    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/beowulf-at-kxt-underground",
-    "price_from": null,
-    "free_event": false,
-    "source": "cityofsydney",
-    "snippet": "An adaptation of the epic poem 'Beowulf'. Here, there be dragons."
   },
   {
     "id": "5e095fa06b35",

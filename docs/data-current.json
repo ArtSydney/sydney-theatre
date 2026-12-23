@@ -1632,6 +1632,22 @@
     "snippet": "Direct from West End, Olivier Award-nominated Trevor Ashley makes his return to the Sydney. "
   },
   {
+    "id": "be8f0fb18b23",
+    "title": "It’s Gatsby Darling – cabaret show & dinner",
+    "venue": "300 Barangaroo Ave",
+    "venue_id": "",
+    "suburb": "Barangaroo",
+    "genre": "musical",
+    "status": "active",
+    "start_date": "2027-02-26",
+    "end_date": "2027-02-26",
+    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/its-gatsby-darling-cabaret-show-and-dinner",
+    "price_from": null,
+    "free_event": false,
+    "source": "cityofsydney",
+    "snippet": "Get ready to transport back to the roaring 20s at our “It’s Gatsby Darling” Cabaret Show"
+  },
+  {
     "id": "0567ea7b6e82",
     "title": "A Beginner’s Guide to Ancient Egypt",
     "venue": "Riverside Theatres",
@@ -2176,6 +2192,22 @@
     "snippet": ""
   },
   {
+    "id": "d9976c9833d1",
+    "title": "“Rhinestones & Revolvers” – Burlesque Show & Dinner",
+    "venue": "Cardea Barangaroo",
+    "venue_id": "",
+    "suburb": "Sydney",
+    "genre": "play",
+    "status": "active",
+    "start_date": "2027-01-30",
+    "end_date": "2027-01-30",
+    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/rhinestones-revolvers-burlesque-show-dinner",
+    "price_from": null,
+    "free_event": false,
+    "source": "cityofsydney",
+    "snippet": "Flirty burlesque shows, dazzling showgirls, rhinestone-studded glamour and enough Southern charm to make you blush."
+  },
+  {
     "id": "23eb76e4db42",
     "title": "The Elixir of Love",
     "venue": "Sydney Opera House",
@@ -2302,6 +2334,22 @@
     "free_event": false,
     "source": "venue-feed",
     "snippet": "A powerful double bill where female physicality explores what it means to live as a woman as we face existential crisis."
+  },
+  {
+    "id": "bfd1dc56eaee",
+    "title": "Casino Royale - Circus show and dinner",
+    "venue": "Cardea Barangaroo",
+    "venue_id": "",
+    "suburb": "Sydney",
+    "genre": "play",
+    "status": "active",
+    "start_date": "2027-01-23",
+    "end_date": "2027-01-23",
+    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/casino-royale-circus-show-dinner",
+    "price_from": null,
+    "free_event": false,
+    "source": "cityofsydney",
+    "snippet": "A daring circus show with high-octane dance and breathtaking acts, plus optional two-course dinner."
   },
   {
     "id": "59e40dc14c97",
@@ -2432,6 +2480,22 @@
     "snippet": ""
   },
   {
+    "id": "cb835c9919bb",
+    "title": "“Le Cabaret du Diamant” – French Cabaret Show & Dinner",
+    "venue": "300 Barangaroo Avenue",
+    "venue_id": "",
+    "suburb": "Barangaroo",
+    "genre": "play",
+    "status": "active",
+    "start_date": "2027-01-16",
+    "end_date": "2027-01-16",
+    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/le-cabaret-du-diamant-french-cabaret-show-dinner",
+    "price_from": null,
+    "free_event": false,
+    "source": "cityofsydney",
+    "snippet": "Burlesque cabaret with Parisian glamour, outrageous showgirls and cheeky indulgence at Cardea."
+  },
+  {
     "id": "2b02e16f86b7",
     "title": "Truck Driver",
     "venue": "The Pavilion Performing Arts Centre",
@@ -2446,6 +2510,22 @@
     "free_event": false,
     "source": "venue-feed",
     "snippet": "Sydney Festival returns to Sutherland with a solo theatrical experience that interrogates Australian masculinity with brutal honesty and unexpected grace."
+  },
+  {
+    "id": "d5522c2e8f53",
+    "title": "Cirque Du Tease – Circus burlesque show and dinner",
+    "venue": "Cardea Barangaroo",
+    "venue_id": "",
+    "suburb": "Sydney",
+    "genre": "play",
+    "status": "active",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-15",
+    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/cirque-du-tease-circus-burlesque-show-and-dinner",
+    "price_from": null,
+    "free_event": false,
+    "source": "cityofsydney",
+    "snippet": "Our most popular show. Be dazzled as the enchanting allure of burlesque meets the jaw-dropping spectacle of the circus."
   },
   {
     "id": "e29f1a9a6013",
@@ -2576,6 +2656,22 @@
     "snippet": ""
   },
   {
+    "id": "abf610c53d0e",
+    "title": "Cirque Empire",
+    "venue": "Coliseum Theatre",
+    "venue_id": "coliseum-theatre",
+    "suburb": "Sydney",
+    "genre": "play",
+    "status": "active",
+    "start_date": "2027-01-10",
+    "end_date": "2027-01-16",
+    "booking_url": "https://www.todaytix.com/sydney/shows/48568-cirque-empire-syd",
+    "price_from": 74.3,
+    "free_event": false,
+    "source": "todaytix",
+    "snippet": ""
+  },
+  {
     "id": "78f6ae03e181",
     "title": "Hook's Neverland",
     "venue": "Sydney Opera House",
@@ -2640,20 +2736,20 @@
     "snippet": "Five actors perform a fast, funny, and physical Shakespeare play in a natural park setting."
   },
   {
-    "id": "abf610c53d0e",
-    "title": "Cirque Empire",
-    "venue": "Coliseum Theatre",
-    "venue_id": "coliseum-theatre",
+    "id": "96fd8caaa364",
+    "title": "A Night at Cardea - variety burlesque show and dinner",
+    "venue": "Cardea Barangaroo",
+    "venue_id": "",
     "suburb": "Sydney",
     "genre": "play",
     "status": "active",
-    "start_date": "2027-01-07",
-    "end_date": "2027-01-16",
-    "booking_url": "https://www.todaytix.com/sydney/shows/48568-cirque-empire-syd",
-    "price_from": 74.3,
+    "start_date": "2027-01-08",
+    "end_date": "2027-01-08",
+    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/a-night-at-cardea-variety-show-burlesque-and-dinner",
+    "price_from": null,
     "free_event": false,
-    "source": "todaytix",
-    "snippet": ""
+    "source": "cityofsydney",
+    "snippet": "Step into the glamorous world of Cardea for an unforgettable evening of live entertainment, dining and indulgence"
   },
   {
     "id": "a44ac68fd658",
@@ -2832,6 +2928,22 @@
     "snippet": "Opera Australia season."
   },
   {
+    "id": "b3c55a4c8628",
+    "title": "The Choir of Man",
+    "venue": "Sydney Opera House",
+    "venue_id": "sydney-opera-house",
+    "suburb": "Sydney",
+    "genre": "musical",
+    "status": "active",
+    "start_date": "2026-12-23",
+    "end_date": "2027-01-24",
+    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/the-choir-of-man",
+    "price_from": null,
+    "free_event": false,
+    "source": "cityofsydney",
+    "snippet": "The smash-hit, foot-stomping, feel-good pub musical opens this December"
+  },
+  {
     "id": "5b56a154811a",
     "title": "Anything Goes / Christmas Edition",
     "venue": "The Oxford Hotel",
@@ -2848,22 +2960,6 @@
     "snippet": "One last musical theatre blowout before Christmas: a festive community cabaret with John Milligan."
   },
   {
-    "id": "b3c55a4c8628",
-    "title": "The Choir of Man",
-    "venue": "Sydney Opera House",
-    "venue_id": "sydney-opera-house",
-    "suburb": "Sydney",
-    "genre": "musical",
-    "status": "active",
-    "start_date": "2026-12-22",
-    "end_date": "2027-01-24",
-    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/the-choir-of-man",
-    "price_from": null,
-    "free_event": false,
-    "source": "cityofsydney",
-    "snippet": "The smash-hit, foot-stomping, feel-good pub musical opens this December"
-  },
-  {
     "id": "f078034089a9",
     "title": "Beowulf at KXT Underground",
     "venue": "KXT on Broadway",
@@ -2871,7 +2967,7 @@
     "suburb": "Ultimo",
     "genre": "play",
     "status": "active",
-    "start_date": "2026-12-22",
+    "start_date": "2026-12-23",
     "end_date": "2026-12-23",
     "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/beowulf-at-kxt-underground",
     "price_from": null,
@@ -2887,7 +2983,7 @@
     "suburb": "Haymarket",
     "genre": "play",
     "status": "active",
-    "start_date": "2026-12-22",
+    "start_date": "2026-12-23",
     "end_date": "2026-12-23",
     "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/the-nutcracker",
     "price_from": null,

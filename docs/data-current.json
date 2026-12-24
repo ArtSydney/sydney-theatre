@@ -2999,7 +2999,7 @@
     "suburb": "Sydney",
     "genre": "musical",
     "status": "active",
-    "start_date": "2026-12-24",
+    "start_date": "2026-12-25",
     "end_date": "2027-01-24",
     "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/the-choir-of-man",
     "price_from": null,
@@ -3118,22 +3118,6 @@
     "free_event": false,
     "source": "todaytix",
     "snippet": "The internationally acclaimed Cirque du Soleil production ‘Kooza’ is coming to Sydney in 2026 with tickets on sale now."
-  },
-  {
-    "id": "d67fa9991b90",
-    "title": "BonkerZ Comedy Clubs Weekly \"Catch A Rising Comic\" Show",
-    "venue": "",
-    "venue_id": "",
-    "suburb": "Sydney",
-    "genre": "comedy",
-    "status": "active",
-    "start_date": "2026-08-20",
-    "end_date": "2026-12-24",
-    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/valentine-2-for-1-show",
-    "price_from": null,
-    "free_event": false,
-    "source": "cityofsydney",
-    "snippet": "BonkerZ is back with a whole new show. Catch A Rising Comic features some of the cities hottest up and comers & newbies."
   },
   {
     "id": "ba08f9a834ab",

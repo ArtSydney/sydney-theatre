@@ -3040,22 +3040,6 @@
     "snippet": "The funniest comedians in Sydney are coming to The Drummer every month!"
   },
   {
-    "id": "b3c55a4c8628",
-    "title": "The Choir of Man",
-    "venue": "Sydney Opera House",
-    "venue_id": "sydney-opera-house",
-    "suburb": "Sydney",
-    "genre": "musical",
-    "status": "active",
-    "start_date": "2026-12-25",
-    "end_date": "2027-01-24",
-    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/the-choir-of-man",
-    "price_from": null,
-    "free_event": false,
-    "source": "cityofsydney",
-    "snippet": "The smash-hit, foot-stomping, feel-good pub musical opens this December"
-  },
-  {
     "id": "0f72f48b078d",
     "title": "Great Opera Hits",
     "venue": "Sydney Opera House",
@@ -3063,13 +3047,29 @@
     "suburb": "Sydney",
     "genre": "opera",
     "status": "active",
-    "start_date": "2026-12-24",
+    "start_date": "2026-12-27",
     "end_date": "2027-03-21",
     "booking_url": "https://opera.org.au/whats-on/sydney",
     "price_from": 74,
     "free_event": false,
     "source": "venue-feed",
     "snippet": "Opera Australia season."
+  },
+  {
+    "id": "b3c55a4c8628",
+    "title": "The Choir of Man",
+    "venue": "Sydney Opera House",
+    "venue_id": "sydney-opera-house",
+    "suburb": "Sydney",
+    "genre": "musical",
+    "status": "active",
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-24",
+    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/the-choir-of-man",
+    "price_from": null,
+    "free_event": false,
+    "source": "cityofsydney",
+    "snippet": "The smash-hit, foot-stomping, feel-good pub musical opens this December"
   },
   {
     "id": "5b56a154811a",

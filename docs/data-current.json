@@ -2864,6 +2864,22 @@
     "snippet": "Megan Wilding’s acclaimed battle of wits and some home truths."
   },
   {
+    "id": "136d4b533faf",
+    "title": "Rooftop Comedy - Glebe",
+    "venue": "185 Glebe Point Rd",
+    "venue_id": "",
+    "suburb": "Glebe",
+    "genre": "comedy",
+    "status": "active",
+    "start_date": "2027-01-07",
+    "end_date": "2027-03-04",
+    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/the-drummer-comedy-featuring-annie-boyle",
+    "price_from": null,
+    "free_event": false,
+    "source": "cityofsydney",
+    "snippet": "The funniest comedians in Sydney are coming to The Drummer every month!"
+  },
+  {
     "id": "e241605c046d",
     "title": "Into Space (Sydney premiere)",
     "venue": "Sydney Opera House",
@@ -3022,22 +3038,6 @@
     "free_event": false,
     "source": "venue-feed",
     "snippet": "Opera Australia season."
-  },
-  {
-    "id": "136d4b533faf",
-    "title": "Rooftop Comedy - Glebe",
-    "venue": "185 Glebe Point Rd",
-    "venue_id": "",
-    "suburb": "Glebe",
-    "genre": "comedy",
-    "status": "active",
-    "start_date": "2026-12-28",
-    "end_date": "2027-03-04",
-    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/the-drummer-comedy-featuring-annie-boyle",
-    "price_from": null,
-    "free_event": false,
-    "source": "cityofsydney",
-    "snippet": "The funniest comedians in Sydney are coming to The Drummer every month!"
   },
   {
     "id": "ef76f8e2c353",

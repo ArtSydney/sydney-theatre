@@ -2858,7 +2858,7 @@
     "start_date": "2027-01-07",
     "end_date": "2027-01-23",
     "booking_url": "https://www.todaytix.com/sydney/shows/48130-game-set-match",
-    "price_from": 68,
+    "price_from": 63,
     "free_event": false,
     "source": "todaytix",
     "snippet": "Megan Wilding’s acclaimed battle of wits and some home truths."
@@ -2992,22 +2992,6 @@
     "snippet": "Pop the champagne! Celebrate NYE with Chin Chin - with an exclusive dinner & dazzling burlesque show."
   },
   {
-    "id": "f5771766a154",
-    "title": "2026 Sydney comedy revue",
-    "venue": "State Theatre",
-    "venue_id": "state-theatre",
-    "suburb": "Sydney",
-    "genre": "comedy",
-    "status": "active",
-    "start_date": "2026-12-29",
-    "end_date": "2026-12-29",
-    "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/2026-sydney-comedy-revue",
-    "price_from": null,
-    "free_event": false,
-    "source": "cityofsydney",
-    "snippet": "Don't miss some of Australia’s most beloved comedians at the 2026 Sydney Comedy Revue at the iconic State Theatre"
-  },
-  {
     "id": "b3c55a4c8628",
     "title": "The Choir of Man",
     "venue": "Sydney Opera House",
@@ -3015,7 +2999,7 @@
     "suburb": "Sydney",
     "genre": "musical",
     "status": "active",
-    "start_date": "2026-12-29",
+    "start_date": "2026-12-30",
     "end_date": "2027-01-24",
     "booking_url": "https://whatson.cityofsydney.nsw.gov.au/events/the-choir-of-man",
     "price_from": null,
